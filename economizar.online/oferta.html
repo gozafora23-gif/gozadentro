@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<!-- Mirrored from economizar.online/oferta.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:34 GMT -->
+<head>
+    <script>
+        (function () {
+            const forbidden = ['client_ip_address', 'ip_address', 'client_user_agent'];
+            const originalFbq = window.fbq;
+            window.fbq = function () {
+                if (arguments[0] === 'track' || arguments[0] === 'trackCustom') {
+                    const params = arguments[2];
+                    if (params && typeof params === 'object') {
+                        for (const key of forbidden) {
+                            if (key in params) {
+                                delete params[key];
+                            }
+                        }
+                    }
+                }
+                if (originalFbq) originalFbq.apply(this, arguments);
+                else (window.fbq.q = window.fbq.q || []).push(arguments);
+            };
+            try {
+                const url = new URL(window.location.html);
+                let changed = false;
+                for (const key of forbidden) {
+                    if (url.searchParams.has(key)) {
+                        url.searchParams.delete(key);
+                        changed = true;
+                    }
+                    localStorage.removeItem(key);
+                    sessionStorage.removeItem(key);
+                }
+                if (changed) window.history.replaceState({}, '', url.toString());
+            } catch (e) { }
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Oferta Especial | POUPEGÁS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #003366;
+            --secondary: #ffb11b;
+            --accent: #21ba45;
+            --text: #333;
+            --light: #f8f9fa;
+            --white: #ffffff;
+            --danger: #d32f2f;
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(33, 186, 69, 0.7);
+            }
+
+            70% {
+                transform: scale(1.03);
+                box-shadow: 0 0 0 15px rgba(33, 186, 69, 0);
+            }
+
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(33, 186, 69, 0);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: var(--text);
+            line-height: 1.6;
+            padding-top: 50px;
+
+        }
+
+        .topbar {
+            background-color: #003366;
+            border-bottom: 2px solid #fcb11b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 0.5rem;
+            z-index: 10002;
+        }
+
+        .sticky-wrapper {
+            position: sticky;
+            top: 50px;
+
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            backdrop-filter: blur(8px);
+        }
+
+        .header-btn-area {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .btn-continue {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--white);
+            text-decoration: none;
+            padding: 16px 30px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 17px;
+            width: 100%;
+            max-width: 450px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(33, 186, 69, 0.3);
+            animation: pulse 2s infinite;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cart-summary-top {
+            background: #fff;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 20px;
+        }
+
+        .cart-summary-top h3 {
+            font-size: 14px;
+            color: var(--primary);
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .summary-total-value {
+            font-weight: 800;
+            color: var(--accent);
+            font-size: 16px;
+        }
+
+        .cart-list {
+            list-style: none;
+        }
+
+        .cart-item {
+            display: flex;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            gap: 10px;
+        }
+
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+
+        .cart-item-thumb {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+            background: #fff;
+            padding: 2px;
+            border-radius: 4px;
+            border: 1px solid #eee;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #444;
+            line-height: 1.2;
+            margin-bottom: 3px;
+        }
+
+        .cart-item-price-area {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .cart-item-price-old {
+            font-size: 11px;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .cart-item-price-new {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text);
+        }
+
+        .cart-item-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .qty-btn {
+            width: 24px;
+            height: 24px;
+            border: 1px solid #ddd;
+            background: #fff;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .qty-btn:active {
+            background: #f0f0f0;
+        }
+
+        .qty-val {
+            font-size: 13px;
+            font-weight: 600;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .btn-remove {
+            background: none;
+            border: none;
+            color: var(--danger);
+            cursor: pointer;
+            padding: 5px;
+            display: flex;
+            align-items: center;
+        }
+
+        .btn-back-empty {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 25px;
+            background: var(--primary);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 14px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .headline {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .headline h1 {
+            font-size: 22px;
+            color: var(--primary);
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 0;
+            box-shadow: var(--shadow);
+            border: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 15px;
+            height: 100%;
+            justify-content: space-between;
+        }
+
+        .product-image {
+            max-width: 120px;
+            max-height: 120px;
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        .product-info {
+            padding: 12px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .product-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+            line-height: 1.2;
+            text-align: center;
+        }
+
+        .product-desc {
+            font-size: 11px;
+            color: #555;
+            margin-bottom: 10px;
+            flex: 1;
+        }
+
+        .product-desc ul {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        .product-desc li {
+            position: relative;
+            padding-left: 15px;
+            margin-bottom: 3px;
+        }
+
+        .product-desc li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #21ba45;
+            font-weight: bold;
+        }
+
+        .price-container {
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .price-old {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 11px;
+        }
+
+        .price-new {
+            color: #d32f2f;
+            font-size: 16px;
+            font-weight: 800;
+        }
+
+        .btn-add {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            background: var(--secondary);
+            color: #000;
+            text-align: center;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 11px;
+            transition: transform 0.2s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            min-height: 44px;
+        }
+
+        .btn-add:active {
+            transform: scale(0.98);
+        }
+
+        @media (max-width: 480px) {
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .product-image {
+                max-width: 90px;
+                max-height: 90px;
+            }
+
+            .product-title {
+                font-size: 12px;
+            }
+
+            .product-desc {
+                font-size: 10px;
+            }
+
+            .price-new {
+                font-size: 14px;
+            }
+
+            .btn-add {
+                font-size: 10px;
+                padding: 8px;
+                min-height: 38px;
+            }
+
+            .headline h1 {
+                font-size: 18px;
+            }
+
+            .btn-continue {
+                font-size: 15px;
+                padding: 14px 20px;
+            }
+        }
+
+        /* Upsell Modal Styles */
+        .upsell-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 100000;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(8px);
+            padding: 15px;
+        }
+
+        .upsell-modal {
+            background: #fff;
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            animation: modalSlideUp 0.4s ease-out;
+        }
+
+        @keyframes modalSlideUp {
+            from {
+                transform: translateY(100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .upsell-header {
+            background: #d32f2f;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .upsell-header h2 {
+            font-size: 18px;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        .upsell-body {
+            padding: 20px;
+            background: #fdfdfd;
+        }
+
+        .upsell-subtitle {
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .upsell-options {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .upsell-card {
+            border: 2px solid #eee;
+            border-radius: 15px;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            transition: all 0.2s;
+            position: relative;
+            text-decoration: none;
+            color: inherit;
+            min-height: 110px;
+        }
+
+        .upsell-card:hover,
+        .upsell-card.active {
+            border-color: #21ba45;
+            background: #f7fff9;
+            transform: scale(1.02);
+        }
+
+        .upsell-badge {
+            position: absolute;
+            top: -10px;
+            right: 15px;
+            background: #21ba45;
+            color: #fff;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(33, 186, 69, 0.3);
+            text-transform: uppercase;
+        }
+
+        .upsell-img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        .upsell-info {
+            flex: 1;
+        }
+
+        .upsell-title {
+            font-weight: 800;
+            font-size: 15px;
+            color: #003366;
+            margin-bottom: 4px;
+        }
+
+        .upsell-price-each {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 2px;
+        }
+
+        .upsell-price-total {
+            font-size: 18px;
+            font-weight: 800;
+            color: #d32f2f;
+        }
+
+        .upsell-price-old {
+            font-size: 12px;
+            color: #999;
+            text-decoration: line-through;
+            margin-right: 5px;
+        }
+
+        .btn-upsell-confirm {
+            display: block;
+            width: 100%;
+            background: #21ba45;
+            color: #fff;
+            border: none;
+            padding: 18px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 16px;
+            text-transform: uppercase;
+            margin-top: 20px;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(33, 186, 69, 0.3);
+            transition: all 0.2s;
+        }
+
+        .btn-upsell-refuse {
+            display: block;
+            width: 100%;
+            background: #f1f1f1;
+            color: #666;
+            border: none;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 13px;
+            margin-top: 15px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .upsell-modal .btn-continue-single {
+            display: block;
+            width: 100%;
+            background: #21ba45;
+            color: #fff;
+            padding: 16px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 15px;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+            box-shadow: 0 4px 15px rgba(33, 186, 69, 0.2);
+            text-decoration: none;
+            text-align: center;
+        }
+
+        @media (max-width: 480px) {
+            .upsell-modal {
+                max-width: 100%;
+            }
+
+            .upsell-title {
+                font-size: 14px;
+            }
+
+            .upsell-price-total {
+                font-size: 16px;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+        (function (c, l, a, r, i, t, y) {
+            c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+            t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+            y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "vsd5iu6dqx");
+    </script>
+    <script>
+        (function () {
+            const track = () => fetch('api/track-visitor.json', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ page: 'offer' })
+            }).catch(() => { });
+            track();
+            setInterval(track, 60000);
+        })();
+    </script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <img src="images/Ativo-1%404x.webp" alt="PoupeGás" width="90" height="30"
+            style="height: 30px; width: auto; aspect-ratio: 120/40; object-fit: contain;">
+    </header>
+
+    <div class="sticky-wrapper">
+        <div class="header-btn-area">
+            <button class="btn-continue" onclick="proceedToCheckout()">CONTINUAR PARA PAGAMENTO</button>
+        </div>
+    </div>
+
+    <div class="cart-summary-top" id="cart-summary-top">
+        <div class="container" style="margin: 0 auto; padding: 0;">
+            <h3>Meu Pedido <span class="summary-total-value" id="summary-total">R$ 0,00</span></h3>
+            <ul class="cart-list" id="cart-list">
+
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="headline">
+            <h1>Aproveite estas ofertas exclusivas!</h1>
+            <p>Economize ainda mais adicionando esses itens ao seu pedido</p>
+        </div>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <img src="images/produto1.webp" alt="Bloqueador de Ar" class="product-image" width="400" height="715"
+                    loading="lazy">
+                <div class="product-info">
+                    <div class="product-title">BLOQUEADOR DE AR REDUZ CONTA DE ÁGUA EM 50%</div>
+                    <div class="product-desc">
+                        Sabia que parte da sua conta pode ser ar passando pelo hidrômetro como se fosse água? Esse
+                        acessório
+                        simples impede a passagem de ar pela tubulação.
+                        <ul>
+                            <li>Economia imediata e comprovada</li>
+                            <li>Instalação fácil, sem ferramentas</li>
+                        </ul>
+                    </div>
+                    <div class="price-container">
+                        <span class="price-old">De R$ 39,80</span><br>
+                        <span class="price-new">Por R$ 19,90</span>
+                    </div>
+                    <button class="btn-add"
+                        onclick="addToOrder('Bloqueador de Ar', 19.90, 39.80, 'images/produto1.webp')">ADICIONAR AO
+                        PEDIDO</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/produto2.webp" alt="Kit Registro + Mangueira" class="product-image" width="974"
+                    height="1016" loading="lazy">
+                <div class="product-info">
+                    <div class="product-title">KIT REGISTRO COM VISOR + MANGUEIRA DE 2M</div>
+                    <div class="product-desc">
+                        <b>VALIDADE: 05 ANOS</b>
+                        <ul>
+                            <li>1 Registro de gás com visor/manômetro</li>
+                            <li>1 Mangueira p/ Gás 2 Mts</li>
+                            <li>2 Abraçadeiras 3/4</li>
+                        </ul>
+                    </div>
+                    <div class="price-container">
+                        <span class="price-old">De R$ 49,94</span><br>
+                        <span class="price-new">Por R$ 24,97</span>
+                    </div>
+                    <button class="btn-add"
+                        onclick="addToOrder('Kit Registro + Mangueira', 24.97, 49.94, 'images/produto2.webp')">ADICIONAR
+                        AO
+                        PEDIDO</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/produto3.webp" alt="EnergySaver" class="product-image" width="1024" height="1024"
+                    loading="lazy">
+                <div class="product-info">
+                    <div class="product-title">REDUZIR CONTA DE ENERGIA ATÉ 70% COM ENERGYSAVER®</div>
+                    <div class="product-desc">
+                        Basta conectar em qualquer tomada e ele começa a estabilizar a tensão elétrica, reduzindo o
+                        desperdício de energia causada por picos.
+                        <ul>
+                            <li>Economia de até 70%</li>
+                            <li>Tecnologia alemã</li>
+                            <li>Para casas e escritórios</li>
+                            <li>Plugou, economizou</li>
+                        </ul>
+                    </div>
+                    <div class="price-container">
+                        <span class="price-old">De R$ 49,90</span><br>
+                        <span class="price-new">Por R$ 29,94</span>
+                    </div>
+                    <button class="btn-add"
+                        onclick="addToOrder('EnergySaver', 29.94, 49.90, 'images/produto3.webp')">ADICIONAR AO
+                        PEDIDO</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="images/produto4.webp" alt="Caneta Detector de Gás" class="product-image" width="1153"
+                    height="1198" loading="lazy">
+                <div class="product-info">
+                    <div class="product-title">CANETA QUE DETECTA VAZAMENTO DE GÁS (GLP)</div>
+                    <div class="product-desc">
+                        O detector de vazamento de gás detecta vários tipos de gases e fornece medições precisas, com
+                        som e
+                        luz de alerta!
+                    </div>
+                    <div class="price-container">
+                        <span class="price-old">De R$ 66,46</span><br>
+                        <span class="price-new">Por R$ 33,23</span>
+                    </div>
+                    <button class="btn-add"
+                        onclick="addToOrder('Caneta Detector de Gás', 33.23, 66.46, 'images/produto4.webp')">ADICIONAR
+                        AO
+                        PEDIDO</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Upsell Modal -->
+    <div class="upsell-modal-overlay" id="upsell-modal">
+        <div class="upsell-modal">
+            <div class="upsell-header">
+                <h2>ESPERE! VOCÊ TEM UMA OFERTA ESPECIAL</h2>
+            </div>
+            <div class="upsell-body">
+                <p class="upsell-subtitle">Vimos que você está levando apenas 1 unidade do PoupeGás. Garanta o kit
+                    completo com desconto extra para sua família!</p>
+
+                <div class="upsell-options">
+                    <!-- Option 3 Units -->
+                    <div class="upsell-card" onclick="acceptUpsell(3)">
+                        <span class="upsell-badge">65% OFF - ECONOMIA MÁXIMA</span>
+                        <img src="images/03-eco.jpg" class="upsell-img" alt="3 Unidades">
+                        <div class="upsell-info">
+                            <div class="upsell-title">KIT COM 3 UNIDADES</div>
+                            <div class="upsell-price-each">R$ 24,43 cada</div>
+                            <div class="price-info">
+                                <span class="upsell-price-old">R$ 209,40</span>
+                                <span class="upsell-price-total">R$ 73,29</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Option 2 Units -->
+                    <div class="upsell-card" onclick="acceptUpsell(2)">
+                        <span class="upsell-badge">60% OFF - MAIS VENDIDO</span>
+                        <img src="images/02-eco.jpg" class="upsell-img" alt="2 Unidades">
+                        <div class="upsell-info">
+                            <div class="upsell-title">KIT COM 2 UNIDADES</div>
+                            <div class="upsell-price-each">R$ 27,92 cada</div>
+                            <div class="price-info">
+                                <span class="upsell-price-old">R$ 139,60</span>
+                                <span class="upsell-price-total">R$ 55,84</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-continue-single" onclick="closeUpsellAndRedirect()">NÃO, OBRIGADO! <br>VOU LEVAR SÓ 1
+                    UNIDADE</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function getCart() {
+            try {
+                return JSON.parse(sessionStorage.getItem('cart_items')) || [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function calculatePricing(totalQty) {
+            let unitPrice = 34.90;
+            let oldPrice = 69.80;
+            let id = 'poupegas-kit-1';
+
+            if (totalQty === 2) {
+                unitPrice = 31.41;
+                oldPrice = 139.60;
+                id = 'poupegas-kit-2';
+            } else if (totalQty >= 3) {
+                unitPrice = 27.92;
+                oldPrice = 209.40;
+                id = 'poupegas-kit-3';
+            }
+            return {
+                id: id,
+                unitPrice: unitPrice,
+                oldPrice: oldPrice,
+                total: unitPrice * totalQty
+            };
+        }
+
+        function saveCart(cart) {
+            sessionStorage.setItem('cart_items', JSON.stringify(cart));
+            renderCart();
+        }
+
+        function renderCart() {
+            const cart = getCart();
+            const list = document.getElementById('cart-list');
+            const totalEl = document.getElementById('summary-total');
+            const sticky = document.querySelector('.sticky-wrapper');
+            const summaryTop = document.getElementById('cart-summary-top');
+
+            if (cart.length === 0) {
+                if (sticky) sticky.style.display = 'none';
+                if (summaryTop) {
+                    summaryTop.style.display = 'block'; // Ensure it's visible to show the message
+                    const header = summaryTop.querySelector('h3');
+                    if (header) header.style.display = 'none';
+                }
+                list.innerHTML = `
+                    <div style="text-align: center; padding: 20px 10px;">
+                        <p style="font-size: 16px; font-weight: 600; color: #333; margin-bottom: 15px;">Seu carrinho está vazio.</p>
+                        <button class="btn-back-empty" onclick="window.location.href='index.html'" style="padding: 10px 20px; background: #003366; color: #fff; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">VOLTAR PARA A PÁGINA ANTERIOR</button>
+                    </div>
+                `;
+                totalEl.textContent = 'R$ 0,00';
+                return;
+            }
+
+            if (sticky) sticky.style.display = 'block';
+            if (summaryTop) {
+                summaryTop.style.display = 'block';
+                const header = summaryTop.querySelector('h3');
+                if (header) header.style.display = 'block';
+            }
+
+            let total = 0;
+            list.innerHTML = cart.map((item, index) => {
+                const itemTotal = item.price * item.qty;
+                const itemOldTotal = item.oldPrice ? item.oldPrice * item.qty : null;
+                total += itemTotal;
+
+                let displayQty = item.qty;
+
+                if (item.title.includes('Unidade') && !item._normalized) {
+                    const match = item.title.match(/^(\d+)/);
+                    if (match) displayQty = parseInt(match[1]);
+                }
+
+                const oldPriceHtml = itemOldTotal ? `<span class="cart-item-price-old">R$ ${itemOldTotal.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</span>` : '';
+                return `
+                    <li class="cart-item">
+                        <img src="${item.thumb}" class="cart-item-thumb">
+                        <div class="cart-item-info">
+                            <div class="cart-item-title">${item.title}</div>
+                            <div class="cart-item-price-area">
+                                ${oldPriceHtml}
+                                <span class="cart-item-price-new">R$ ${itemTotal.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-controls">
+                            <button class="qty-btn" onclick="updateQty(${index}, -1)">-</button>
+                            <span class="qty-val">${displayQty}</span>
+                            <button class="qty-btn" onclick="updateQty(${index}, 1)">+</button>
+                            <button class="btn-remove" onclick="removeItem(${index})" title="Remover">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                            </button>
+                        </div>
+                    </li>
+                `;
+            }).join('');
+
+            totalEl.textContent = `R$ ${total.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}`;
+
+            const cartItems = getCart();
+            const checkoutBtnWrapper = document.querySelector('.sticky-wrapper'); // Seletor do wrapper do botão
+
+            if (cartItems.length === 0) {
+                if (checkoutBtnWrapper) checkoutBtnWrapper.style.display = 'none';
+
+                document.getElementById('cart-items-list').innerHTML = `
+                    <div style="text-align: center; padding: 40px 20px;">
+                        <p style="margin-bottom: 20px; font-weight: 600;">Seu carrinho está vazio.</p>
+                        <a href="index.html" class="btn-checkout" style="display: inline-block; background: #333; text-decoration: none;">VOLTAR PARA A HOME</a>
+                    </div>
+                `;
+            } else {
+                if (checkoutBtnWrapper) checkoutBtnWrapper.style.display = 'block';
+            }
+        }
+
+        function updateQty(index, delta) {
+            let cart = getCart();
+            let item = cart[index];
+
+            let realQty = item.qty;
+            if (item.title.includes('Unidade')) {
+                const match = item.title.match(/^(\d+)/);
+                if (match) realQty = parseInt(match[1]);
+            }
+
+            realQty += delta;
+            if (realQty < 1) realQty = 1;
+
+            if (item.title.includes('Economizador')) {
+                const pricing = calculatePricing(realQty);
+
+                item.price = pricing.total;
+                item.qty = 1;
+                item.oldPrice = pricing.oldPrice;
+                item.unit = pricing.unitPrice;
+                item.title = realQty === 1 ? "1 Unidade - Economizador de Gás" : realQty + " Unidades - Economizador de Gás";
+            } else {
+                item.qty = realQty;
+            }
+
+            saveCart(cart);
+        }
+
+        function removeItem(index) {
+            let cart = getCart();
+            cart.splice(index, 1);
+            saveCart(cart);
+        }
+
+        function addToOrder(title, price, oldPrice, thumb) {
+            let cart = getCart();
+            const exists = cart.find(item => item.title === title);
+
+            if (exists) {
+                exists.qty += 1;
+            } else {
+                cart.push({
+                    id: 'upsell-' + Date.now(),
+                    title: title,
+                    qty: 1,
+                    price: price,
+                    oldPrice: oldPrice,
+                    unit: price,
+                    thumb: thumb
+                });
+            }
+
+            saveCart(cart);
+
+            const btn = event.target;
+            const originalText = btn.textContent;
+            btn.textContent = "ADICIONADO!";
+            btn.style.background = "#21ba45";
+            btn.style.color = "#fff";
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.style.background = "";
+                btn.style.color = "";
+            }, 2000);
+        }
+
+        function proceedToCheckout() {
+            const cart = getCart();
+            if (cart.length === 0) {
+                alert("Seu carrinho está vazio!");
+                return;
+            }
+
+            // Verifica se o usuário tem apenas 1 unidade do Economizador de Gás e nada mais
+            const mainProduct = cart.find(item => item.title.includes('Economizador'));
+            const onlyMainProduct = cart.length === 1 && mainProduct;
+
+            if (onlyMainProduct) {
+                let qty = 1;
+                const match = mainProduct.title.match(/^(\d+)/);
+                if (match) qty = parseInt(match[1]);
+
+                if (qty === 1) {
+                    document.getElementById('upsell-modal').style.display = 'flex';
+                    return; // Intercepta o checkout
+                }
+            }
+
+            redirectToCheckout();
+        }
+
+        function acceptUpsell(qty) {
+            let cart = getCart();
+            const mainProductIndex = cart.findIndex(item => item.title.includes('Economizador'));
+
+            if (mainProductIndex !== -1) {
+                // Preços com 5% de desconto extra sobre o total
+                // 2 units: 60% OFF (0.40 * 139.60 = 55.84)
+                // 3 units: 65% OFF (0.35 * 209.40 = 73.29)
+                let price, oldPrice, unit, id;
+                if (qty === 2) {
+                    price = 55.84;
+                    oldPrice = 139.60;
+                    unit = 27.92;
+                    id = 'poupegas-kit-2-upsell';
+                } else {
+                    price = 73.29;
+                    oldPrice = 209.40;
+                    unit = 24.43;
+                    id = 'poupegas-kit-3-upsell';
+                }
+
+                cart[mainProductIndex] = {
+                    ...cart[mainProductIndex],
+                    id: id,
+                    qty: 1,
+                    price: price,
+                    oldPrice: oldPrice,
+                    unit: unit,
+                    title: qty + (qty > 1 ? " Unidades" : " Unidade") + " - Economizador de Gás",
+                    _upsell: true
+                };
+
+                saveCart(cart);
+            }
+
+            redirectToCheckout();
+        }
+
+        function closeUpsellAndRedirect() {
+            document.getElementById('upsell-modal').style.display = 'none';
+            redirectToCheckout();
+        }
+
+        function redirectToCheckout() {
+            try {
+                localStorage.removeItem('active_payment');
+                sessionStorage.removeItem('current_pix');
+            } catch (e) { }
+
+            const params = new URLSearchParams(window.location.search);
+            const getCookie = (name) => {
+                const value = `; ${document.cookie}`;
+                const parts = value.split(`; ${name}=`);
+                if (parts.length === 2) return parts.pop().split(';').shift();
+            };
+
+            const utmifyXcod = getCookie('utmify_xcod') || getCookie('xcod') || localStorage.getItem('utmify_xcod') || localStorage.getItem('xcod');
+            if (utmifyXcod && !params.has('xcod')) params.set('xcod', utmifyXcod);
+
+            const utmifySck = getCookie('utmify_sck') || getCookie('sck') || localStorage.getItem('utmify_sck') || localStorage.getItem('sck');
+            if (utmifySck && !params.has('sck')) params.set('sck', utmifySck);
+
+            const target = 'checkout.html' + (params.toString() ? '?' + params.toString() : '');
+            window.location.href = target;
+        }
+
+        window.onload = renderCart;
+    </script>
+</body>
+
+
+<!-- Mirrored from economizar.online/oferta.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:36 GMT -->
+</html>

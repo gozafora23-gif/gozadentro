@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<!-- Mirrored from economizar.online/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:10 GMT -->
+<head>
+    <script>
+    (function() {
+        const forbidden = ['client_ip_address', 'ip_address', 'client_user_agent'];
+        const originalFbq = window.fbq;
+        window.fbq = function() {
+            if (arguments[0] === 'track' || arguments[0] === 'trackCustom') {
+                const params = arguments[2];
+                if (params && typeof params === 'object') {
+                    for (const key of forbidden) {
+                        if (key in params) {
+                            delete params[key];
+                        }
+                    }
+                }
+            }
+            if (originalFbq) originalFbq.apply(this, arguments);
+            else (window.fbq.q = window.fbq.q || []).push(arguments);
+        };
+        try {
+            const url = new URL(window.location.html);
+            let changed = false;
+            for (const key of forbidden) {
+                if (url.searchParams.has(key)) {
+                    url.searchParams.delete(key);
+                    changed = true;
+                }
+                localStorage.removeItem(key);
+                sessionStorage.removeItem(key);
+            }
+            if (changed) window.history.replaceState({}, '', url.toString());
+        } catch(e) {}
+    })();
+    </script>
+	<meta charset="UTF-8">
+	<title>Economizador de Gás | POUPEGÁS</title>
+	<link rel="preload" as="image" href="images/PRODUTO-POUPEGAS.webp" type="image/webp">
+	<link rel="preload" as="image" href="images/KIT1.webp">
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+	<link rel="preconnect" href="https://www.clarity.ms/">
+	<link rel="preconnect" href="https://viacep.com.br/">
+    <style>
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+	<link rel="alternate" type="application/rss+xml" title="Feed para POUPEGÁS"
+		href="feed/index.html">
+	<link rel="alternate" type="application/rss+xml" title="Feed de comentários para POUPEGÁS"
+		href="comments/feed/index.html">
+	<script src="https://www.clarity.ms/tag/vsd5iu6dqx" async></script>
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+			setTimeout(function () {
+				const track = () => fetch('api/track-visitor.json', {
+					method: 'POST',
+					headers: { 'Content-Type': 'application/json' },
+					body: JSON.stringify({ page: 'landing' })
+				}).catch(() => { });
+				track();
+				setInterval(track, 25000); // 25 seconds ping for 30s server window
+			}, 3000);
+		});
+	</script>
+	<style>
+		
+		@keyframes pulse-red {
+			0% {
+				transform: scale(1);
+				box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+			}
+
+			50% {
+				transform: scale(1.05);
+				box-shadow: 0 0 0 10px rgba(255, 0, 0, 0);
+			}
+
+			100% {
+				transform: scale(1);
+				box-shadow: 0 0 0 0 rgba(255, 0, 0, 0);
+			}
+		}
+
+		.video-btn-pulse,
+		.first-cta-btn {
+			animation: pulse-red 2s infinite !important;
+		}
+
+		@media (max-width: 768px) {
+			.first-cta-wrapper {
+				text-align: center !important;
+				display: flex !important;
+				justify-content: center !important;
+				width: 100% !important;
+				clear: both !important;
+			}
+
+			.first-cta-btn .elementor-button-text {
+				font-size: 13px !important;
+				white-space: nowrap !important;
+			}
+
+			.first-cta-btn {
+				padding-left: 10px !important;
+				padding-right: 10px !important;
+				margin: 0 auto !important;
+				display: inline-flex !important;
+				align-items: center !important;
+				justify-content: center !important;
+			}
+		}
+	</style>
+
+	<link rel="stylesheet" id="jet-engine-frontend-css" href="css/frontend.css" media="all">
+	<link rel="stylesheet" id="custom-overrides-css" href="css/custom-stylesffaf.css?v=1.4" media="all">
+	<style>
+		
+		#ofertas .premium-offer-card {
+			display: block !important;
+			background: #ffffff !important;
+			border-radius: 15px !important;
+			box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+			border: 1px solid rgba(252, 177, 27, 0.2) !important;
+			margin: 0 auto !important;
+			max-width: 500px !important;
+			width: 100% !important;
+			overflow: hidden !important;
+		}
+
+		@media (max-width: 480px) {
+			#ofertas {
+				padding: 30px 5px !important;
+			}
+		}
+
+		#ofertas .offer-header {
+			background: #003366 !important;
+			color: white !important;
+			padding: 12px !important;
+		}
+
+		#ofertas .offer-header h2 {
+			color: white !important;
+			font-size: 18px !important;
+			font-weight: 700 !important;
+			margin: 0 !important;
+		}
+
+		#ofertas .offer-body {
+			padding: 20px !important;
+		}
+
+		#ofertas .btn-offer {
+			display: flex !important;
+			margin-bottom: 12px !important;
+			text-decoration: none !important;
+			border-radius: 10px !important;
+			padding: 12px !important;
+		}
+	</style>
+
+	<link rel="stylesheet" id="hello-elementor-css" href="css/style.min.css" media="print" onload="this.media='all'">
+	<link rel="stylesheet" id="hello-elementor-theme-style-css" href="css/theme.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="elementor-icons-css" href="css/elementor-icons.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="elementor-frontend-css" href="css/frontend.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="elementor-post-2515-css" href="css/post-2515.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="elementor-pro-css" href="css/frontend.min_1.css" media="print" onload="this.media='all'">
+	<link rel="stylesheet" id="widget-image-css" href="css/widget-image.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="widget-heading-css" href="css/widget-heading.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="e-animation-grow-css" href="css/e-animation-grow.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="widget-video-css" href="css/widget-video.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="widget-text-editor-css" href="css/widget-text-editor.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="widget-image-carousel-css" href="css/widget-image-carousel.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="e-shapes-css" href="css/shapes.min.css" media="print" onload="this.media='all'">
+	<link rel="stylesheet" id="widget-accordion-css" href="css/widget-accordion.min.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" id="elementor-post-3283-css" href="css/post-3283.css" media="print"
+		onload="this.media='all'">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&amp;display=swap" />
+	<style>
+		
+		.yt-lazy-container {
+			background-color: #000;
+			position: relative;
+			padding-bottom: 56.25%;
+			height: 0;
+			overflow: hidden;
+			cursor: pointer;
+			border-radius: 8px;
+		}
+
+		.yt-lazy-container img {
+			width: 100%;
+			top: -16.82%;
+			left: 0;
+			opacity: 0.7;
+		}
+
+		.yt-lazy-container .play-button {
+			width: 68px;
+			height: 48px;
+			left: 50%;
+			top: 50%;
+			margin-left: -34px;
+			margin-top: -24px;
+			position: absolute;
+			background: url('https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_(2017).svg') no-repeat center;
+			background-size: contain;
+			filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.5));
+			transition: transform 0.3s ease;
+			animation: yt-pulse 2s infinite;
+		}
+
+		@keyframes yt-pulse {
+			0% {
+				transform: scale(1);
+			}
+
+			50% {
+				transform: scale(1.1);
+			}
+
+			100% {
+				transform: scale(1);
+			}
+		}
+
+		.yt-lazy-container:hover .play-button {
+			transform: scale(1.2);
+			animation: none;
+		}
+
+		.yt-lazy-container iframe {
+			width: 100%;
+			height: 100%;
+			position: absolute;
+			top: 0;
+			left: 0;
+		}
+	</style>
+	<script>
+		function loadYoutube(el, id) {
+			const videoId = id || el.getAttribute('data-video-id');
+			el.innerHTML = `<iframe src="https://www.youtube.com/embed/${videoId}?autoplay=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+		}
+
+		function initYoutubeThumbnails() {
+			document.querySelectorAll('.yt-lazy-container').forEach(container => {
+				const id = container.getAttribute('data-video-id');
+				if (id && !container.querySelector('img')) {
+					const img = document.createElement('img');
+					img.src = `https://img.youtube.com/vi/${id}/hqdefault.jpg`;
+					img.alt = "Vídeo Depoimento";
+					img.width = 356;
+					img.height = 267;
+					container.prepend(img);
+				}
+			});
+		}
+		document.addEventListener('DOMContentLoaded', initYoutubeThumbnails);
+	</script>
+
+	<link rel="canonical" href="index.html">
+	<meta property="og:url" content="https://economizar.online/">
+	<meta property="og:title" content="Chegou o novo economizador de gás de cozinha POUPEGÁS!">
+	<meta property="og:description"
+		content="O POUPEGÁS é essencial para seu dia a dia, pois te ajuda e reduzir as despesas com gás de cozinha. O produto foi testado e aprovado por laboratório acreditado pelo INMETRO (CRL 0163). Tem 1 ano de garantia e 5 anos de validade. São 60 meses de ECONOMIA garantida!">
+	<meta property="og:image" content="images/tumb-site-POUPEGAS.webp">
+	<style>
+		.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+		.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+			background-image: none !important;
+		}
+
+		@media screen and (max-height: 1024px) {
+
+			.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+			.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+				background-image: none !important;
+			}
+		}
+
+		@media screen and (max-height: 640px) {
+
+			.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+			.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+				background-image: none !important;
+			}
+		}
+	</style>
+	<link rel="icon" href="images/cropped-Logo_icon-32x32.webp" sizes="32x32">
+	<link rel="icon" href="images/cropped-Logo_icon-192x192.webp" sizes="192x192">
+	<link rel="apple-touch-icon" href="images/cropped-Logo_icon-180x180.webp">
+	<meta name="msapplication-TileImage"
+		content="images/cropped-Logo_icon-270x270.webp">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <script src="../cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+    <script>
+      window.pixelId = "69acf13dd00245dbbe02f88b";
+      var a = document.createElement("script");
+      a.setAttribute("async", "");
+      a.setAttribute("defer", "");
+      a.setAttribute("src", "../cdn.utmify.com.br/scripts/pixel/pixel.js");
+      document.head.appendChild(a);
+    </script>
+</head>
+
+<body
+	class="wp-singular page-template page-template-elementor_canvas page page-id-3283 wp-theme-hello-elementor elementor-default elementor-template-canvas elementor-kit-2515 elementor-page elementor-page-3283">
+	<div data-elementor-type="wp-page" data-elementor-id="3283" class="elementor elementor-3283"
+		data-elementor-post-type="page">
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-04dab5b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="04dab5b" data-element_type="section" data-settings="{" background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-15a2577"
+					data-id="15a2577" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						
+						<div class="hero-branding">
+							<img src="images/Ativo-1%404x.webp" alt="PoupeGás" width="120" height="40"
+								style="height: 40px; width: auto; aspect-ratio: 120 / 40; object-fit: contain;">
+							<div class="hero-divider"></div>
+							<div class="hero-tagline">Tecnologia de<br>Economia Real</div>
+						</div>
+
+						<h1 class="hero-headline">PARE DE DESPERDIÇAR GÁS E DINHEIRO AGORA MESMO!</h1>
+
+						<p class="hero-subheadline">Tecnologia de estabilização de pressão que garante até <b>35% de
+								economia real</b> e mais autonomia para o seu botijão.</p>
+
+						<div class="hero-benefits">
+							<div class="benefit-item">
+								<div class="benefit-icon">
+									<svg viewBox="0 0 24 24">
+										<path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+									</svg>
+								</div>
+								<span>Instalação em 30 segundos (Sem ferramentas).</span>
+							</div>
+							<div class="benefit-item">
+								<div class="benefit-icon">
+									<svg viewBox="0 0 24 24">
+										<path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+									</svg>
+								</div>
+								<span>Blindagem contra desperdício de pressão.</span>
+							</div>
+							<div class="benefit-item">
+								<div class="benefit-icon">
+									<svg viewBox="0 0 24 24">
+										<path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+									</svg>
+								</div>
+								<span>35% mais autonomia para o seu botijão.</span>
+							</div>
+						</div>
+
+						<div class="elementor-button-wrapper first-cta-wrapper">
+							<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow first-cta-btn"
+								href="#ofertas">
+								<span class="elementor-button-content-wrapper">
+									<span class="elementor-button-text">QUERO ECONOMIZAR AGORA</span>
+								</span>
+							</a>
+						</div>
+					</div>
+				</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0295cd7"
+					data-id="0295cd7" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-6b201e6 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="6b201e6" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-1adc7ae"
+									data-id="1adc7ae" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-42c41e6 elementor-widget elementor-widget-image"
+											data-id="42c41e6" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img decoding="async" width="514" height="793" src="images/KIT1.webp"
+													class="attachment-full size-full wp-image-2963" alt="Kit PoupeGás"
+													srcset="images/KIT1.webp 514w, images/KIT1.webp 194w"
+													sizes="(max-width: 514px) 100vw, 514px" fetchpriority="high">
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-shark-tank elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			style="background: #ffffff; padding: 60px 0; border-bottom: 2px solid #f0f0f0;">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-widget elementor-widget-heading text-center"
+							style="margin-bottom: 40px;">
+							<div class="elementor-widget-container">
+								<h2 class="elementor-heading-title elementor-size-default"
+									style="color: #003366; font-weight: 800; font-size: var(--fs-h2); text-align: center;">
+									Destaque Shark Tank Brasil</h2>
+								<div style="display: flex; justify-content: center; margin-bottom: 20px;">
+									<img src="images/ROUND-STICKER-DOUBLE-CLICK-TO-EDIT.png" alt="Selo Shark Tank"
+										width="80" height="80" style="width: 80px; height: auto;" loading="lazy">
+								</div>
+								<p
+									style="font-size: var(--fs-body); color: #555; margin-top: 15px; text-align: center; max-width: 800px; margin-left: auto; margin-right: auto;">
+									O PoupeGás foi validado pelos maiores investidores do país. <b>Tecnologia
+										patenteada</b> que já ajuda milhares de famílias brasileiras a economizar todos
+									os meses.</p>
+							</div>
+						</div>
+						<div class="elementor-container elementor-column-gap-default"
+							style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 40px;">
+							<div class="elementor-column elementor-col-40"
+								style="flex: 1; min-width: 300px; max-width: 450px;">
+								<img loading="lazy" decoding="async" width="800" height="800" src="images/shark1.webp"
+									alt="Shark Tank Brasil"
+									style="border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.12); width: 100%; height: auto;">
+							</div>
+							<div class="elementor-column elementor-col-40"
+								style="flex: 1; min-width: 300px; max-width: 450px;">
+								<img loading="lazy" decoding="async" width="800" height="372"
+									src="images/Sergio-Zimerman-Monique-Evelle-Joao-Appolinario-Carlos-Semenzato-Carol-Paiffer-e-Joel-Jota.-Creditos_-Guido-Ferreira_Sony-Channel-1-scaled-copiar.webp"
+									alt="Painel Shark Tank"
+									style="border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.12); width: 100%; height: auto;">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="ofertas" class="elementor-section elementor-top-section elementor-element"
+			style="padding: 20px 10px; background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);">
+			<div class="premium-offer-card"
+				style="background:#fff !important; border-radius:15px !important; box-shadow:0 10px 30px rgba(0,0,0,0.1) !important; border:1px solid #ff0000 !important; max-width:500px !important; width:100% !important; margin:0 auto !important; overflow:hidden !important; display:block !important;">
+				<div class="offer-header"
+					style="background:#cc0000 !important; color:#fff !important; padding:8px !important; text-align:center !important;">
+					<h2
+						style="color:#fff !important; margin:0 !important; font-size:18px !important; font-weight:700 !important; text-transform:uppercase !important; font-family:sans-serif !important;">
+						ESTOQUE LIMITADO: ÚLTIMAS UNIDADES</h2>
+				</div>
+				<div
+					style="background: #fff3cd; color: #856404; padding: 6px 10px; text-align: center; font-size: 13px; font-weight: bold; border-bottom: 1px solid #ffeeba;">
+					⚠️ Atenção: Oferta exclusiva válida somente até hoje <b><span id="hoje-extenso"></span></b>!
+				</div>
+				<script>
+					(function () {
+						const data = new Date();
+						const dias = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
+						const dia = String(data.getDate()).padStart(2, '0');
+						const mes = String(data.getMonth() + 1).padStart(2, '0');
+						const diaSemana = dias[data.getDay()];
+						document.getElementById('hoje-extenso').innerText = dia + '/' + mes + ' ' + diaSemana;
+					})();
+				</script>
+				<div class="offer-body" style="padding: 12px 15px;">
+					<img src="images/PRODUTO-POUPEGAS.webp" class="product-hero-image" alt="PoupeGás" width="500" height="500"
+						fetchpriority="high"
+						style="max-width: 100%; height: auto; display: block; margin: 0 auto 15px;">
+
+					<div
+						style="color: #cc0000; font-weight: 800; text-align: center; font-size: 15px; margin-bottom: 10px;">
+						FRETE GRÁTIS + 4 BÔNUS EXCLUSIVOS
+					</div>
+
+					<div class="offer-buttons-container">
+						
+						<a href="javascript:void(0)" onclick="addToCart(3)" class="btn-offer btn-3-units">
+							<span class="badge-discount bg-green">60% OFF - MELHOR PREÇO</span>
+							<div class="unit-info">
+								<span class="unit-count">3 UNIDADES</span>
+								<span class="unit-price">R$ 27,92 cada</span>
+							</div>
+							<div class="price-info">
+								<span class="price-old">De R$ 209,40</span>
+								<span class="price-total">R$ 83,76</span>
+							</div>
+							<div class="btn-choose-offer">ESCOLHER ESSA OFERTA</div>
+						</a>
+
+						<a href="javascript:void(0)" onclick="addToCart(2)" class="btn-offer btn-2-units">
+							<span class="badge-discount bg-blue">55% OFF - MAIS VENDIDO</span>
+							<div class="unit-info">
+								<span class="unit-count">2 UNIDADES</span>
+								<span class="unit-price">R$ 31,41 cada</span>
+							</div>
+							<div class="price-info">
+								<span class="price-old">De R$ 139,60</span>
+								<span class="price-total">R$ 62,82</span>
+							</div>
+							<div class="btn-choose-offer">ESCOLHER ESSA OFERTA</div>
+						</a>
+
+						<a href="javascript:void(0)" onclick="addToCart(1)" class="btn-offer btn-1-unit">
+							<span class="badge-discount bg-orange">50% OFF</span>
+							<div class="unit-info">
+								<span class="unit-count">1 UNIDADE</span>
+								<span class="unit-price">R$ 34,90 cada</span>
+							</div>
+							<div class="price-info">
+								<span class="price-old">De R$ 69,80</span>
+								<span class="price-total">R$ 34,90</span>
+							</div>
+							<div class="btn-choose-offer">ESCOLHER ESSA OFERTA</div>
+						</a>
+					</div>
+
+					<img src="images/M7DMy0nlWkmgptSumX0Obg.png" class="payment-img" alt="Meios de Pagamento"
+						width="317" height="36" loading="lazy" style="max-width: 100%; height: auto; display: block; margin: 20px auto 0;">
+
+				</div>
+			</div>
+		</section>
+
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-124ee4e3 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="124ee4e3" data-element_type="section" id="economia" data-settings="{"
+			background_background":"gradient"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2898d0f9"
+					data-id="2898d0f9" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-4b1131ca elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="4b1131ca" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-1804cda6"
+									data-id="1804cda6" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-231ed9c2 elementor-widget elementor-widget-heading"
+											data-id="231ed9c2" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">Por que o
+													PoupeGás é a escolha inteligente?</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-1bcf889 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="1bcf889" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-33e5e5f0"
+									data-id="33e5e5f0" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-653d6da8 elementor-widget elementor-widget-image"
+											data-id="653d6da8" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="60" height="52"
+													src="images/high-speed.png" class="attachment-full size-full"
+													alt="Estabiliza a Pressão">
+											</div>
+										</div>
+										<h2 class="elementor-heading-title elementor-size-default"
+											style="font-size: 18px; color: #003366; font-weight: 700; margin-top: 15px;">
+											Estabiliza a Pressão</h2>
+										<p style="font-size: 14px; color: #666; margin-top: 10px;">Mantém a chama ideal
+											e reduz desperdícios.</p>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-e8d9380"
+									data-id="e8d9380" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-1b86769e elementor-widget elementor-widget-image"
+											data-id="1b86769e" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="37" height="53"
+													src="images/touch.png" class="attachment-full size-full"
+													alt="Fácil Instalação">
+											</div>
+										</div>
+										<h2 class="elementor-heading-title elementor-size-default"
+											style="font-size: 18px; color: #003366; font-weight: 700; margin-top: 15px;">
+											Fácil Instalação</h2>
+										<p style="font-size: 14px; color: #666; margin-top: 10px;">Encaixe simples em
+											poucos segundos.</p>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-1c82d711"
+									data-id="1c82d711" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-769c015d elementor-widget elementor-widget-image"
+											data-id="769c015d" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="55" height="53"
+													src="images/growth.png" class="attachment-full size-full"
+													alt="Economia Real">
+											</div>
+										</div>
+										<h2 class="elementor-heading-title elementor-size-default"
+											style="font-size: 18px; color: #003366; font-weight: 700; margin-top: 15px;">
+											Economia Real</h2>
+										<p style="font-size: 14px; color: #666; margin-top: 10px;">Economize até <b>35%
+												de gás</b> toda vez que cozinhar.</p>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-4b03d073"
+									data-id="4b03d073" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-6bf9676c elementor-widget elementor-widget-image"
+											data-id="6bf9676c" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="45" height="45"
+													src="images/1053811.png" class="attachment-full size-full"
+													alt="Durabilidade">
+											</div>
+										</div>
+										<h2 class="elementor-heading-title elementor-size-default"
+											style="font-size: 18px; color: #003366; font-weight: 700; margin-top: 15px;">
+											Alta Durabilidade</h2>
+										<p style="font-size: 14px; color: #666; margin-top: 10px;">Peça única e
+											blindada. Dura por anos.</p>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-4557fda6 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="4557fda6" data-element_type="section" data-settings="{" background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5fcb7418"
+					data-id="5fcb7418" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-1286008a elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="1286008a" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-6192b8e3"
+									data-id="6192b8e3" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-7d4ba27a elementor-widget elementor-widget-video"
+											data-id="7d4ba27a" data-element_type="widget" data-settings="{"
+											youtube_url":"https:\="" \="" www.youtube.com\=""
+											watch?v="KIW6dReENoo&ab_channel=Economizare"
+											,"video_type":"youtube","controls":"yes"}""
+											data-widget_type="video.default">
+											<div class="elementor-widget-container">
+												<div class="elementor-wrapper elementor-open-inline">
+													<div class="elementor-video"></div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-3b348b1b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="3b348b1b" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-12c83200"
+									data-id="12c83200" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-29b369d elementor-widget elementor-widget-image"
+											data-id="29b369d" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="558" height="233"
+													src="images/3e1.webp"
+													class="attachment-large size-large wp-image-2918" alt=""
+													srcset="images/3e1.webp 558w, images/3e1-300x125.webp 300w"
+													sizes="(max-width: 558px) 100vw, 558px">
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-351f3b76"
+									data-id="351f3b76" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-45bdf532 elementor-widget elementor-widget-heading"
+											data-id="45bdf532" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">a cada 3
+													você<br>
+													economizA 1 botijão</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-443709a3 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			id="como-funciona" style="background: #f9f9f9; padding: 60px 0;">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-widget elementor-widget-heading text-center"
+							style="margin-bottom: 40px;">
+							<div class="elementor-widget-container">
+								<h2 class="elementor-heading-title elementor-size-default"
+									style="color: #003366; font-weight: 800; font-size: var(--fs-h2); text-align: center;">
+									A CIÊNCIA POR TRÁS DA ECONOMIA</h2>
+								<p
+									style="font-size: var(--fs-body); color: #555; text-align: center; margin-top: 10px;">
+									Entenda por que o regulador padrão faz você perder dinheiro e como o <b>PoupeGás</b>
+									resolve o problema estabilizando o fluxo.</p>
+							</div>
+							<div style="text-align: center; margin-top: 15px;">
+								<button class="video-btn-pulse" onclick="openVideoModal()"
+									style="background-color: #ff0000; color: white; border: none; padding: 10px 20px; border-radius: 50px; font-weight: 700; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; animation: pulse-red 2s infinite;">
+									<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+										<path
+											d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z" />
+									</svg>
+									ASSISTIR VÍDEO DE INSTALAÇÃO
+								</button>
+							</div>
+							
+							<div style="margin-top: 25px; max-width: 500px; margin-left: auto; margin-right: auto;">
+								<div
+									style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); display: flex; flex-direction: column;">
+									<img src="images/instale-voce-mesmo-veja-como-e-facil.webp" alt="Instale você mesmo" width="1799" height="365"
+										style="width: 100%; height: auto; display: block; margin: 0; border-radius: 15px 15px 0 0;"
+										loading="lazy">
+									<img src="images/instalar_fogao.webp" alt="Instalação Simples" width="640" height="729"
+										style="width: 100%; height: auto; display: block; margin: 0; border-radius: 0 0 15px 15px;"
+										loading="lazy">
+								</div>
+							</div>
+						</div>
+
+						<div class="elementor-container elementor-column-gap-default"
+							style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center;">
+
+							<div id="videoModal"
+								style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 99999; justify-content: center; align-items: center; flex-direction: column;">
+								<button onclick="closeVideoModal()"
+									style="position: absolute; top: 20px; right: 20px; background: none; border: none; color: white; font-size: 40px; cursor: pointer;">&times;</button>
+								<div style="width: 90%; max-width: 800px; aspect-ratio: 16/9; background: #000;">
+									<iframe id="youtubeIframe" width="100%" height="100%" src="#" frameborder="0"
+										allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+										allowfullscreen></iframe>
+								</div>
+								<div style="margin-top: 20px;">
+									<a href="#ofertas" onclick="closeVideoModal()"
+										style="background-color: #00c853; color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none; font-weight: 700; display: inline-block; font-size: 18px;">SIM,
+										QUERO ECONOMIZAR GÁS AGORA</a>
+								</div>
+							</div>
+
+							<script>
+								function openVideoModal() {
+									document.getElementById('videoModal').style.display = 'flex';
+
+									document.getElementById('youtubeIframe').src = 'https://www.youtube.com/embed/pKF8QA5muFM?autoplay=1';
+								}
+								function closeVideoModal() {
+									document.getElementById('videoModal').style.display = 'none';
+
+									document.getElementById('youtubeIframe').src = '';
+								}
+							</script>
+
+							<div class="elementor-column elementor-col-100" style="flex: 1; min-width: 300px;">
+								<div class="elementor-widget-wrap">
+									<div class="benefit-step"
+										style="display: flex; align-items: flex-start; margin-bottom: 25px;">
+										<div
+											style="background: #003366; color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 15px; flex-shrink: 0;">
+											1</div>
+										<p style="margin: 0; color: #444;"><b>Conexão Direta:</b> Rosqueie o PoupeGás
+											entre o botijão e o seu regulador atual. Sem ferramentas, sem vazamento.</p>
+									</div>
+									<div class="benefit-step"
+										style="display: flex; align-items: flex-start; margin-bottom: 25px;">
+										<div
+											style="background: #003366; color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 15px; flex-shrink: 0;">
+											2</div>
+										<p style="margin: 0; color: #444;"><b>Estabilização Milimétrica:</b> Ele impede
+											que o gás saia "soprando" em rajadas, o que causa desperdício invisível.</p>
+									</div>
+									<div class="benefit-step"
+										style="display: flex; align-items: flex-start; margin-bottom: 25px;">
+										<div
+											style="background: #003366; color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; margin-right: 15px; flex-shrink: 0;">
+											3</div>
+										<p style="margin: 0; color: #444;"><b>Poder de Chama Azul:</b> Você ganha uma
+											chama estável e potente, cozinhando mais rápido com 35% menos gás.</p>
+									</div>
+
+									<div style="margin-top: 30px;">
+										<a class="elementor-button elementor-button-link elementor-size-sm elementor-animation-grow"
+											href="#ofertas"
+											style="background-color: #00c853; color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none; font-weight: 700; display: inline-block;">QUERO
+											ECONOMIZAR AGORA</a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section id="depoimentos" style="padding: 60px 0; background: #fff;">
+			<div class="elementor-container elementor-column-gap-default" style="display: block;">
+				<div class="elementor-widget-container" style="text-align: center; margin-bottom: 40px;">
+					<h2 style="color: #003366; font-weight: 800; font-size: var(--fs-h2); text-transform: uppercase;">
+						O QUE DIZEM NOSSOS CLIENTES</h2>
+					<p style="font-size: var(--fs-body); color: #666;">Resultados reais de quem já está economizando
+						todos os
+						meses.</p>
+				</div>
+				<div
+					style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; max-width: 1100px; margin: 0 auto;">
+					
+					<div
+						style="flex: 1; min-width: 300px; max-width: 340px; background: #f8fbfd; padding: 25px; border-radius: 15px; border: 1px solid #e1e8ed; display: flex; flex-direction: column;">
+						<div style="margin-bottom: 15px;">
+							<img loading="lazy" src="images/Depoimento1.webp" alt="Depoimento 1" width="750" height="1000"
+								style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+							<div style="color: #fcb11b; font-size: 18px; margin-bottom: 5px;">★★★★★</div>
+							<p style="font-style: italic; color: #444; font-size: 15px; line-height: 1.5; flex: 1;">"No
+								começo
+								achei que era conversa, mas como tem o selo do Shark Tank resolvi arriscar. Instalei em
+								2
+								minutos e o primeiro botijão durou quase 20 dias a mais que o normal. Se paga
+								rapidinho."</p>
+						</div>
+						<div style="font-weight: 700; color: #003366; border-top: 1px solid #eee; padding-top: 15px;">
+							Ricardo M.,
+							42 anos
+						</div>
+					</div>
+					
+					<div
+						style="flex: 1; min-width: 300px; max-width: 340px; background: #f8fbfd; padding: 25px; border-radius: 15px; border: 1px solid #e1e8ed; display: flex; flex-direction: column;">
+						<div style="margin-bottom: 15px;">
+							<img loading="lazy" src="images/Depoimento2.webp" alt="Depoimento 2" width="750" height="1000"
+								style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+							<div style="color: #fcb11b; font-size: 18px; margin-bottom: 5px;">★★★★★</div>
+							<p style="font-style: italic; color: #444; font-size: 15px; line-height: 1.5; flex: 1;">
+								"Produto
+								robusto, metal de qualidade. A lógica é simples: ele estabiliza a pressão. O gás aqui em
+								casa
+								estava durando pouco, agora com o PoupeGás a economia é visível. Recomendo muito."</p>
+						</div>
+						<div style="font-weight: 700; color: #003366; border-top: 1px solid #eee; padding-top: 15px;">
+							Eduardo S.,
+							38 anos
+						</div>
+					</div>
+					
+					<div
+						style="flex: 1; min-width: 300px; max-width: 340px; background: #f8fbfd; padding: 25px; border-radius: 15px; border: 1px solid #e1e8ed; display: flex; flex-direction: column;">
+						<div style="margin-bottom: 15px;">
+							<img loading="lazy" src="images/Depoimento3.webp" alt="Depoimento 3" width="748" height="1000"
+								style="width: 100%; height: 200px; object-fit: cover; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+							<div style="color: #fcb11b; font-size: 18px; margin-bottom: 5px;">★★★★★</div>
+							<p style="font-style: italic; color: #444; font-size: 15px; line-height: 1.5; flex: 1;">
+								"Chegou
+								super rápido. O que mais gostei foi a facilidade. Minha esposa também notou que o
+								rendimento
+								aumentou. Vale cada centavo pela paz de espírito de economizar."</p>
+						</div>
+						<div style="font-weight: 700; color: #003366; border-top: 1px solid #eee; padding-top: 15px;">
+							Marcos
+							Oliveira, 45
+							anos</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-6228900 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="6228900" data-element_type="section" id="comprar" data-settings="{"
+			background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4eb429e6"
+					data-id="4eb429e6" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-3269f1a4 elementor-widget elementor-widget-image"
+							data-id="3269f1a4" data-element_type="widget" data-widget_type="image.default">
+							<div class="elementor-widget-container">
+								<img loading="lazy" decoding="async" width="563" height="7" src="images/barra_.webp"
+									class="attachment-large size-large wp-image-2922" alt=""
+									srcset="images/barra_.webp 563w, images/barra_-300x4.webp 300w"
+									sizes="(max-width: 563px) 100vw, 563px">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-1c89745b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="1c89745b" data-element_type="section" data-settings="{" background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-2f68a1b"
+					data-id="2f68a1b" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-3c178d56 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="3c178d56" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-17212028"
+									data-id="17212028" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-63a5ad0a elementor-widget elementor-widget-heading"
+											data-id="63a5ad0a" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">+ 4 Bônus
+													incríveis que você irá levar GRATUITAMENTE:</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-67f3bc1c elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="67f3bc1c" data-element_type="section" data-settings="{" background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1b73e76e"
+					data-id="1b73e76e" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="bonus-grid-section" style="padding: 20px 0;">
+							<div class="elementor-container"
+								style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; max-width: 1000px; margin: 0 auto; padding: 0 10px;">
+								
+								<div
+									style="background: #fff; padding: 15px 10px; border-radius: 12px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); border: 1px solid #eee; display: flex; flex-direction: column; align-items: center; text-align: center;">
+									<img loading="lazy" src="images/mockup_laptop.webp" alt="Bonus 1" width="800" height="861" style="max-width: 100px; width: 100%; height: auto; margin-bottom: 10px;">
+									<img loading="lazy" src="images/7r2MrTOcKU6wFchlT4WIxw.png" alt="Selo" width="105" height="104" style="width: 35px; height: auto; margin-bottom: 8px;">
+									<h3
+										style="font-size: 15px; color: #003366; font-weight: 700; margin-bottom: 5px; line-height: 1.2;">
+										Marmita Fitness em vídeo</h3>
+									<p style="font-size: 12px; color: #666; margin: 0; line-height: 1.3;">Técnicas e
+										receitas para economizar.</p>
+								</div>
+								
+								<div
+									style="background: #fff; padding: 15px 10px; border-radius: 12px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); border: 1px solid #eee; display: flex; flex-direction: column; align-items: center; text-align: center;">
+									<img loading="lazy" src="images/Mockup-Ebook-dividas.webp" alt="Bonus 2" width="800" height="731" style="max-width: 100px; width: 100%; height: auto; margin-bottom: 10px;">
+									<img loading="lazy" src="images/UILh4OvTIUeNMbKRZDzSA.png" alt="Selo" width="105" height="104" style="width: 35px; height: auto; margin-bottom: 8px;">
+									<h3
+										style="font-size: 15px; color: #003366; font-weight: 700; margin-bottom: 5px; line-height: 1.2;">
+										Livro - Como sair das dívidas</h3>
+									<p style="font-size: 12px; color: #666; margin: 0; line-height: 1.3;">Guia
+										estratégico de economia doméstica.</p>
+								</div>
+								
+								<div
+									style="background: #fff; padding: 15px 10px; border-radius: 12px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); border: 1px solid #eee; display: flex; flex-direction: column; align-items: center; text-align: center;">
+									<img loading="lazy" src="images/Mockup-Ebook-viagem.webp" alt="Bonus 3" width="800" height="731" style="max-width: 100px; width: 100%; height: auto; margin-bottom: 10px;">
+									<img loading="lazy" src="images/xGm5CvAcs0WZaeiz8fnvlQ.png" alt="Selo" width="105" height="104" style="width: 35px; height: auto; margin-bottom: 8px;">
+									<h3
+										style="font-size: 15px; color: #003366; font-weight: 700; margin-bottom: 5px; line-height: 1.2;">
+										Livro - Especialista em Viagem</h3>
+									<p style="font-size: 12px; color: #666; margin: 0; line-height: 1.3;">Viaje mais e
+										melhor gastando muito menos.</p>
+								</div>
+								
+								<div
+									style="background: #fff; padding: 15px 10px; border-radius: 12px; box-shadow: 0 3px 15px rgba(0,0,0,0.05); border: 1px solid #eee; display: flex; flex-direction: column; align-items: center; text-align: center;">
+									<img loading="lazy" src="images/mockup_laptop-002.webp" alt="Bonus 4" width="800" height="847" style="max-width: 100px; width: 100%; height: auto; margin-bottom: 10px;">
+									<img loading="lazy" src="images/dWEfpj2FDUGK4JjsJs146w.png" alt="Selo" width="105" height="104" style="width: 35px; height: auto; margin-bottom: 8px;">
+									<h3
+										style="font-size: 15px; color: #003366; font-weight: 700; margin-bottom: 5px; line-height: 1.2;">
+										Bônus SURPRESA</h3>
+									<p style="font-size: 12px; color: #666; margin: 0; line-height: 1.3;">Receitas
+										exclusivas para sua economia.</p>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-3e39e46a elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="3e39e46a" data-element_type="section">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-7784cfda"
+					data-id="7784cfda" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-4f012264 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="4f012264" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-39e349a4"
+									data-id="39e349a4" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-733645ab elementor-widget elementor-widget-heading"
+											data-id="733645ab" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">Garanta sua
+													OFERTA ESPECIAL enquanto durar o estoque!</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-5d71f950 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="5d71f950" data-element_type="section" data-settings="{" background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4135cd2f"
+					data-id="4135cd2f" data-element_type="column" data-settings="{"
+					background_background":"classic"}"="">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-4fe53cee elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="4fe53cee" data-element_type="section" data-settings="{"
+							background_background":"classic"}"="">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-719b86f5"
+									data-id="719b86f5" data-element_type="column" data-settings="{"
+									background_background":"classic"}"="">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-44359ec8 elementor-widget elementor-widget-image"
+											data-id="44359ec8" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="217" height="287"
+													src="images/mockup-garantia60dias.webp"
+													class="attachment-full size-full wp-image-2929" alt="">
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-56ed2201"
+									data-id="56ed2201" data-element_type="column" data-settings="{"
+									background_background":"classic"}"="">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-26c08f49 elementor-widget elementor-widget-heading"
+											data-id="26c08f49" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default"
+													style="color: #003366; font-weight: 800; font-size: 24px;">Garantia
+													Blindada PoupeGás</h2>
+											</div>
+										</div>
+										<div class="elementor-element elementor-element-6b579ec9 elementor-widget elementor-widget-heading"
+											data-id="6b579ec9" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<p style="font-size: 16px; color: #555; line-height: 1.6;">
+													Temos tanta confiança no resultado que oferecemos <b>garantia
+														dupla</b>:<br><br>
+													1. <b>7 Dias</b>: Devolução garantida por lei após o
+													recebimento.<br>
+													2. <b>60 Dias</b>: Se você não notar a economia no seu consumo de
+													gás, devolvemos 100% do seu dinheiro. Sem perguntas, sem enrolação.
+												</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-79d5f674 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="79d5f674" data-element_type="section">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5f34f78a"
+					data-id="5f34f78a" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-25abdd2 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="25abdd2" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-2d05456e"
+									data-id="2d05456e" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-4a879c5b elementor-widget elementor-widget-heading"
+											data-id="4a879c5b" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">Você não está
+													sozinho, a economia
+													do PoupeGás já chegou em muitas casas</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-1d48155e elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="1d48155e" data-element_type="section" data-settings="{" shape_divider_bottom":"curve"}"="">
+			<div class="elementor-shape elementor-shape-bottom" data-negative="false">
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+					<path class="elementor-shape-fill"
+						d="M1000,4.3V0H0v4.3C0.9,23.1,126.7,99.2,500,100S1000,22.7,1000,4.3z"></path>
+				</svg>
+			</div>
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-6e7cab36"
+					data-id="6e7cab36" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-15a905ac elementor-widget elementor-widget-video"
+							data-id="15a905ac" data-element_type="widget" data-settings="{" youtube_url":"https:\=""
+							\="" youtu.be\="" bisc47hlf0o","video_type":"youtube"}"="" data-widget_type="video.default">
+							<div class="elementor-widget-container">
+								<div class="elementor-wrapper elementor-open-inline">
+									<div class="yt-lazy-container" data-video-id="bISc47Hlf0o"
+										onclick="loadYoutube(this)">
+										<div class="play-button"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-159c8d27"
+					data-id="159c8d27" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-26176489 elementor-widget elementor-widget-video"
+							data-id="26176489" data-element_type="widget" data-settings="{" youtube_url":"https:\=""
+							\="" youtu.be\="" s9gt0r8zqt8","video_type":"youtube"}"="" data-widget_type="video.default">
+							<div class="elementor-widget-container">
+								<div class="elementor-wrapper elementor-open-inline">
+									<div class="yt-lazy-container" data-video-id="s9GT0r8zqt8"
+										onclick="loadYoutube(this)">
+										<div class="play-button"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-3425e291"
+					data-id="3425e291" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-71310be4 elementor-widget elementor-widget-video"
+							data-id="71310be4" data-element_type="widget" data-settings="{" youtube_url":"https:\=""
+							\="" youtu.be\="" kzahhmqkods","video_type":"youtube"}"="" data-widget_type="video.default">
+							<div class="elementor-widget-container">
+								<div class="elementor-wrapper elementor-open-inline">
+									<div class="yt-lazy-container" data-video-id="KZahhMqkOds"
+										onclick="loadYoutube(this)">
+										<div class="play-button"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-1c68bffb elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="1c68bffb" data-element_type="section">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-58224106"
+					data-id="58224106" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-2749f7b0 elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="2749f7b0" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-389855fa"
+									data-id="389855fa" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-465a524c elementor-widget elementor-widget-heading"
+											data-id="465a524c" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">Quem somos
+												</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-4e77726b"
+									data-id="4e77726b" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-672abc32 elementor-widget elementor-widget-image"
+											data-id="672abc32" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="114" height="114"
+													src="images/SELO-ECO.png"
+													class="attachment-full size-full wp-image-2946" alt="">
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-349a3d9f elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="349a3d9f" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-5c564651"
+									data-id="5c564651" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-afc4904 elementor-widget elementor-widget-text-editor"
+											data-id="afc4904" data-element_type="widget"
+											data-widget_type="text-editor.default">
+											<div class="elementor-widget-container">
+												<p>Desde 2010, a <strong>Economizare</strong> tem a missão de levar
+													economia e segurança para as casas brasileiras. Nossa tecnologia
+													nasceu de uma patente exclusiva, validada inicialmente no exigente
+													mercado corporativo.</p>
+												<p>Com fabricação própria e rigorosos padrões de qualidade, hoje focamos
+													em soluções domésticas que unem sustentabilidade e economia real.
+													Cada regulador PoupeGás é projetado para entregar o máximo de
+													eficiência com 100% de segurança para sua família.</p>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-4acef25c"
+									data-id="4acef25c" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-22009fb6 elementor-widget elementor-widget-image"
+											data-id="22009fb6" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="800" height="263"
+													src="images/fabrica-1024x336.webp"
+													class="attachment-large size-large wp-image-3133" alt=""
+													srcset="images/fabrica-1024x336.webp 1024w, images/fabrica-300x98.webp 300w, images/fabrica-768x252.webp 768w, images/fabrica.webp 1304w"
+													sizes="(max-width: 800px) 100vw, 800px">
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-6b773cf2 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="6b773cf2" data-element_type="section">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1592137a"
+					data-id="1592137a" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-76e9aa82 elementor-widget elementor-widget-heading"
+							data-id="76e9aa82" data-element_type="widget" data-widget_type="heading.default">
+							<div class="elementor-widget-container">
+								<h2 class="elementor-heading-title elementor-size-default">Perguntas Frequentes</h2>
+							</div>
+						</div>
+						<div class="elementor-element elementor-element-35cdf853 elementor-widget elementor-widget-accordion"
+							data-id="35cdf853" data-element_type="widget" data-widget_type="accordion.default">
+							<div class="elementor-widget-container">
+								<style>
+								.custom-faq details {
+									background: #fff;
+									border: 1px solid #eee;
+									border-radius: 8px;
+									margin-bottom: 15px;
+									padding: 15px 20px;
+									box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+									transition: all 0.3s ease;
+								}
+								.custom-faq summary {
+									font-size: 16px;
+									font-weight: 700;
+									color: #444;
+									cursor: pointer;
+									list-style: none; 
+									outline: none;
+									position: relative;
+									padding-left: 30px;
+								}
+								.custom-faq summary::-webkit-details-marker {
+									display: none;
+								}
+								.custom-faq summary::before {
+									content: '+';
+									position: absolute;
+									left: 0;
+									top: 50%;
+									transform: translateY(-50%);
+									font-size: 24px;
+									color: #003366;
+									font-weight: bold;
+								}
+								.custom-faq details[open] summary::before {
+									content: '-';
+								}
+								.custom-faq .faq-content {
+									margin-top: 15px;
+									font-size: 15px;
+									color: #666;
+									padding-left: 30px;
+									line-height: 1.5;
+								}
+								.custom-faq .faq-content p {
+									margin: 0;
+									display: flex;
+									align-items: flex-start;
+								}
+								.custom-faq .faq-content svg {
+									width: 22px;
+									height: 22px;
+									margin-right: 12px;
+									fill: #21ba45;
+									flex-shrink: 0;
+									margin-top: -2px;
+								}
+								</style>
+								<div class="custom-faq">
+									<details>
+										<summary>É seguro?</summary>
+										<div class="faq-content"><p><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Sim, funciona sem alterar seu fogão.</p></div>
+									</details>
+									<details>
+										<summary>Precisa de instalação profissional?</summary>
+										<div class="faq-content"><p><svg viewBox="0 0 24 24" style="fill:#1d4ed8;"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>Não, você mesmo instala em minutos.</p></div>
+									</details>
+									<details>
+										<summary>Serve em qualquer botijão?</summary>
+										<div class="faq-content"><p><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Compatível com modelos comuns.</p></div>
+									</details>
+									<details>
+										<summary>E se eu não gostar?</summary>
+										<div class="faq-content"><p><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>Você tem 60 dias de garantia. Você pode usar e testar por 60 dias e se não enxergar resultado nós devolvemos seu dinheiro.</p></div>
+									</details>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-11e9d17c elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="11e9d17c" data-element_type="section">
+			<div class="elementor-background-overlay"></div>
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5d088623"
+					data-id="5d088623" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-7b8a5c16 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="7b8a5c16" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-265129b9"
+									data-id="265129b9" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-13eab90e elementor-widget elementor-widget-heading"
+											data-id="13eab90e" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">VOCÊ AINDA
+													TEM ALGUMA DÚVIDA QUE NÃO FOI RESPONDIDA AQUI?</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-2bc54acb elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="2bc54acb" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-40d846fc"
+									data-id="40d846fc" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-1b53daae elementor-widget elementor-widget-image"
+											data-id="1b53daae" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="400" height="400"
+													src="images/icon-whats.png"
+													class="attachment-large size-large wp-image-2931" alt=""
+													srcset="images/icon-whats.png 400w, images/icon-whats-300x300.png 300w, images/icon-whats-150x150.png 150w"
+													sizes="(max-width: 400px) 100vw, 400px">
+											</div>
+										</div>
+										<div class="elementor-element elementor-element-55264cc elementor-widget elementor-widget-heading"
+											data-id="55264cc" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">ATENDIMENTO
+													POR</h2>
+											</div>
+										</div>
+										<div class="elementor-element elementor-element-6b28c152 elementor-widget elementor-widget-heading"
+											data-id="6b28c152" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-widget-container">
+												<h2 class="elementor-heading-title elementor-size-default">WHATSAPP</h2>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-7ddb290b elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="7ddb290b" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-6dd5286"
+									data-id="6dd5286" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-55fce2ad elementor-widget elementor-widget-heading"
+											data-id="55fce2ad" data-element_type="widget"
+											data-widget_type="heading.default">
+											<div class="elementor-element elementor-element-2002d3f3 elementor-widget elementor-widget-heading"
+												data-id="2002d3f3" data-element_type="widget"
+												data-widget_type="heading.default">
+												<div class="elementor-element elementor-element-3a8a8cfb elementor-align-center elementor-widget elementor-widget-button"
+													data-id="3a8a8cfb" data-element_type="widget"
+													data-widget_type="button.default">
+													<div class="elementor-widget-container">
+														<div class="elementor-button-wrapper">
+															<a class="elementor-button elementor-button-link elementor-size-sm"
+																href="#"
+																onclick="window.location.href='whatsapp://send?phone=5573991162903';">
+																<span class="elementor-button-content-wrapper">
+																	<span class="elementor-button-text">ENVIAR
+																		MENSAGEM</span>
+																</span>
+															</a>
+														</div>
+
+														</span>
+														</a>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-2326ea42 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="2326ea42" data-element_type="section" data-settings="{" background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-24aae5f1"
+					data-id="24aae5f1" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<section
+							class="elementor-section elementor-inner-section elementor-element elementor-element-2433a54d elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+							data-id="2433a54d" data-element_type="section">
+							<div class="elementor-container elementor-column-gap-default">
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-2c6ecc2a"
+									data-id="2c6ecc2a" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-7bb010d1 elementor-widget elementor-widget-image"
+											data-id="7bb010d1" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="183" height="66"
+													src="images/Objeto-Inteligente-de-Vetor.png"
+													class="attachment-large size-large wp-image-2933" alt="">
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-24d0a351"
+									data-id="24d0a351" data-element_type="column">
+									<div class="elementor-widget-wrap elementor-element-populated">
+										<div class="elementor-element elementor-element-61eb3558 elementor-widget elementor-widget-image"
+											data-id="61eb3558" data-element_type="widget"
+											data-widget_type="image.default">
+											<div class="elementor-widget-container">
+												<img loading="lazy" decoding="async" width="360" height="109"
+													src="images/shark.png"
+													class="attachment-full size-full wp-image-3269" alt=""
+													srcset="images/shark.png 360w, images/shark-300x91.png 300w"
+													sizes="(max-width: 360px) 100vw, 360px">
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</section>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section
+			class="elementor-section elementor-top-section elementor-element elementor-element-78d41767 elementor-section-boxed elementor-section-height-default elementor-section-height-default"
+			data-id="78d41767" data-element_type="section" data-settings="{" background_background":"classic"}"="">
+			<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-761587de"
+					data-id="761587de" data-element_type="column">
+					<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-54fbf31f elementor-widget elementor-widget-text-editor"
+							data-id="54fbf31f" data-element_type="widget" data-widget_type="text-editor.default">
+							<div class="elementor-widget-container">
+								2025 © Economizare | CNPJ 26.682.422/0001-88 <br>PoupeGás | Todos os direitos
+								reservados. </div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</div>
+	
+	<button class="floating-cart-toggle" onclick="toggleCart()">
+		<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+			stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+			<circle cx="9" cy="21" r="1" />
+			<circle cx="20" cy="21" r="1" />
+			<path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+		</svg>
+		<span class="cart-count-badge" id="cart-count" style="display: none;">0</span>
+	</button>
+
+	<div class="cart-sidebar-overlay" id="cart-overlay" onclick="if(event.target === this) toggleCart()">
+		<div class="cart-sidebar">
+			<div class="cart-header">
+				<h2>Seu Carrinho</h2>
+				<button class="close-cart" onclick="toggleCart()">&times;</button>
+			</div>
+
+			<div class="cart-items-container" id="cart-items">
+				
+			</div>
+
+			<div class="cart-footer" id="cart-footer" style="display: none;">
+				<div class="cart-total-row">
+					<span class="cart-total-label">Total</span>
+					<span class="cart-total-value" id="cart-total">R$ 0,00</span>
+				</div>
+				<button class="btn-checkout" onclick="proceedToCheckout()">FINALIZAR COMPRA</button>
+			</div>
+		</div>
+	</div>
+
+	<script>
+		let cart = {
+			items: []
+		};
+
+		function toggleCart() {
+			const overlay = document.getElementById('cart-overlay');
+			if (overlay) overlay.classList.toggle('active');
+		}
+
+		function addToCart(qtyToAdd) {
+			const productId = "poupegas";
+			const existingItem = cart.items.find(item => item.id === productId);
+
+			if (existingItem) {
+				existingItem.qty += qtyToAdd;
+			} else {
+				cart.items.push({
+					id: productId,
+					title: "Economizador",
+					qty: qtyToAdd,
+					thumb: "images/PRODUTO-CARRINHO.webp"
+				});
+			}
+
+			updateCart();
+			proceedToCheckout();
+		}
+
+		function updateQuantity(delta) {
+			if (cart.items.length > 0) {
+				cart.items[0].qty += delta;
+				if (cart.items[0].qty <= 0) {
+					cart.items = [];
+				}
+			}
+			updateCart();
+		}
+
+		function removeFromCart() {
+			cart.items = [];
+			updateCart();
+		}
+
+		function calculatePricing(totalQty) {
+			let unitPrice = 34.90;
+			let oldPrice = 69.80;
+			if (totalQty === 2) {
+				unitPrice = 31.41;
+				oldPrice = 139.60;
+			} else if (totalQty >= 3) {
+				unitPrice = 27.92;
+				oldPrice = 209.40;
+			}
+			return {
+				unitPrice: unitPrice,
+				oldPrice: totalQty === 1 ? 69.80 : oldPrice,
+				total: unitPrice * totalQty
+			};
+		}
+
+		function updateCart() {
+			const container = document.getElementById('cart-items');
+			const footer = document.getElementById('cart-footer');
+			const countBadge = document.getElementById('cart-count');
+			const totalEl = document.getElementById('cart-total');
+
+			if (cart.items.length === 0) {
+				container.innerHTML = `
+					<div class="cart-empty-msg">
+						<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+						<p style="font-size: 1.1rem; color: #666; margin-bottom: 25px;">Seu carrinho está vazio.</p>
+						<button class="btn-continue-shopping" onclick="toggleCart()" style="padding: 12px 25px; background: #003366; color: #fff; border: none; border-radius: 30px; font-weight: 600; cursor: pointer; transition: opacity 0.2s;">Continuar Comprando</button>
+					</div>
+				`;
+				footer.style.display = 'none';
+				countBadge.style.display = 'none';
+				return;
+			}
+
+			const item = cart.items[0];
+			const pricing = calculatePricing(item.qty);
+
+			container.innerHTML = `
+				<div class="cart-item">
+					<img src="${item.thumb}" class="cart-item-thumb" alt="${item.title}">
+					<div class="cart-item-info">
+						<div class="cart-item-header">
+							<div class="cart-item-title">Você está levando ${item.qty} Unidades do Economizador de Gás</div>
+							<button class="btn-remove-item" onclick="removeFromCart()" title="Remover produto">
+								<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+							</button>
+						</div>
+						<div class="cart-item-controls">
+							<div class="qty-control">
+								<button class="qty-btn" onclick="updateQuantity(-1)">-</button>
+								<span>${item.qty}</span>
+								<button class="qty-btn" onclick="updateQuantity(1)">+</button>
+							</div>
+							<div class="cart-item-prices">
+								<div class="price-strike">De R$ ${pricing.oldPrice.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</div>
+								${item.qty > 1 ? `<div class="price-item-unit">R$ ${pricing.unitPrice.toLocaleString('pt-BR', { minimumFractionDigits: 2 })} cada</div>` : ''}
+								<div class="price-item-total">R$ ${pricing.total.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			`;
+
+			const today = new Date();
+			const dd = String(today.getDate()).padStart(2, '0');
+			const mm = String(today.getMonth() + 1).padStart(2, '0');
+			const dateStr = `${dd}/${mm}`;
+
+			footer.style.display = 'block';
+			footer.innerHTML = `
+				<div class="cart-urgency-alert">
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+					<span>Aproveite frete grátis só até hoje (${dateStr})</span>
+				</div>
+				<div class="cart-summary-total">
+					<span>Total</span>
+					<span id="cart-total">R$ ${pricing.total.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}</span>
+				</div>
+				<button class="btn-checkout" onclick="proceedToCheckout()">FINALIZAR COMPRA</button>
+			`;
+
+			countBadge.style.display = 'flex';
+			countBadge.textContent = item.qty;
+		}
+
+		function proceedToCheckout() {
+			if (cart.items.length === 0) return;
+
+			const item = cart.items[0];
+			const pricing = calculatePricing(item.qty);
+
+			const itemTitle = item.qty === 1 ? "1 Unidade - Economizador de Gás" : item.qty + " Unidades - Economizador de Gás";
+			const cartItems = [{
+				id: "poupegas-kit-" + item.qty,
+				title: itemTitle,
+				qty: 1, // No checkout legado, tratamos o "pack" como 1 item com o preço total
+				price: pricing.total,
+				oldPrice: pricing.oldPrice,
+				unit: pricing.unitPrice,
+				thumb: item.thumb
+			}];
+
+			sessionStorage.setItem('cart_items', JSON.stringify(cartItems));
+			
+			// Captura parâmetros da URL e cookies (para cross-domain)
+			const params = new URLSearchParams(window.location.search);
+			
+			const getCookie = (name) => {
+				const value = `; ${document.cookie}`;
+				const parts = value.split(`; ${name}=`);
+				if (parts.length === 2) return parts.pop().split(';').shift();
+			};
+
+			const utmifyXcod = getCookie('utmify_xcod') || getCookie('xcod') || localStorage.getItem('utmify_xcod') || localStorage.getItem('xcod');
+			if (utmifyXcod && !params.has('xcod')) params.set('xcod', utmifyXcod);
+
+			const utmifySck = getCookie('utmify_sck') || getCookie('sck') || localStorage.getItem('utmify_sck') || localStorage.getItem('sck');
+			if (utmifySck && !params.has('sck')) params.set('sck', utmifySck);
+
+			const target = 'oferta.html' + (params.toString() ? '?' + params.toString() : '');
+			window.location.href = target;
+		}
+
+		try {
+			updateCart(); // Ensure empty state is rendered on load
+			const savedCart = sessionStorage.getItem('cart_items');
+			if (savedCart) {
+				const items = JSON.parse(savedCart);
+				if (items.length > 0) {
+
+				}
+			}
+		} catch (e) { }
+	</script>
+</body>
+
+
+<!-- Mirrored from economizar.online/ by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:29 GMT -->
+</html>

@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<!-- Mirrored from economizar.online/checkout.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:36 GMT -->
+<head>
+  <script>
+  (function() {
+      const forbidden = ['client_ip_address', 'ip_address', 'client_user_agent'];
+      const originalFbq = window.fbq;
+      window.fbq = function() {
+          if (arguments[0] === 'track' || arguments[0] === 'trackCustom') {
+              const params = arguments[2];
+              if (params && typeof params === 'object') {
+                  for (const key of forbidden) {
+                      if (key in params) {
+                          delete params[key];
+                      }
+                  }
+              }
+          }
+          if (originalFbq) originalFbq.apply(this, arguments);
+          else (window.fbq.q = window.fbq.q || []).push(arguments);
+      };
+      try {
+          const url = new URL(window.location.html);
+          let changed = false;
+          for (const key of forbidden) {
+              if (url.searchParams.has(key)) {
+                  url.searchParams.delete(key);
+                  changed = true;
+              }
+              localStorage.removeItem(key);
+              sessionStorage.removeItem(key);
+          }
+            if (changed) window.history.replaceState({}, '', url.toString());
+        } catch(e) {}
+    })();
+    </script>
+    <script src="../cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+  <script>
+    window.pixelId = "69acf13dd00245dbbe02f88b";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "../cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(a);
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Finalizar Compra - PoupeGás</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #003366;
+      --green: #25D366;
+      --dark: #333;
+      --card: #fff;
+      --muted: #666;
+      --shadow: 0 10px 30px rgba(0, 0, 0, .08);
+      --font: 'Poppins', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: 'Poppins', sans-serif;
+      letter-spacing: -0.01em;
+      font-weight: 700;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      font-family: var(--font);
+      margin: 0;
+      background: #f7f8fb;
+      color: var(--dark);
+      padding: 12px 8px
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 980px;
+      margin: 12px auto;
+      background: var(--card);
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: var(--shadow)
+    }
+
+    @media(min-width:1200px) {
+      .wrap {
+        padding: 20px;
+        border-radius: 12px
+      }
+    }
+
+    h1 {
+      font-size: 1.25rem;
+      margin: 0 0 12px;
+      text-transform: uppercase;
+      color: var(--dark)
+    }
+
+    .steps {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px
+    }
+
+    .step {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 999px;
+      text-align: center;
+      background: #f0f3f6;
+      font-weight: 700;
+      color: var(--muted)
+    }
+
+    .step.active {
+      background: #fcb11b;
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(230, 186, 76, 0.2)
+    }
+
+    .steps {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 18px;
+      align-items: center
+    }
+
+    .steps .step {
+      flex: 0 0 auto;
+      min-width: 40px;
+      height: 40px;
+      padding: 0;
+      background: #f0f3f6;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative
+    }
+
+    .steps .step .step-number {
+      font-weight: 800;
+      color: var(--secondary);
+      display: block
+    }
+
+    .steps .step .step-label {
+      display: none;
+      margin-left: 8px;
+      white-space: nowrap;
+      font-weight: 700;
+      color: var(--muted)
+    }
+
+    .steps .step.active {
+      min-width: auto;
+      height: auto;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #fcb11b;
+      color: #fff;
+      display: inline-flex;
+      align-items: center
+    }
+
+    .steps .step.active .step-number {
+      color: #fff;
+      margin-right: 8px
+    }
+
+    .steps .step.active .step-label {
+      display: block;
+      color: #fff
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      line-height: 1.6
+    }
+
+    label {
+      font-size: .95rem;
+      color: var(--muted);
+      font-weight: 700;
+      display: block;
+      margin-bottom: 6px
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #e6e9ec;
+      font-size: 1rem;
+      width: 100%;
+      margin-bottom: 10px
+    }
+
+    .row {
+      display: flex;
+      gap: 14px
+    }
+
+    .row>* {
+      flex: 1
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-top: 10px
+    }
+
+    h1,
+    h2 {
+      line-height: 1.3;
+      margin-bottom: 8px
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 12px
+    }
+
+    .muted {
+      line-height: 1.5
+    }
+
+    .btn-cta,
+    .addcart-full,
+    .btn-primary,
+    .btn,
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 24px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1.125rem;
+      text-decoration: none;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(135deg, #12BD03 0%, #25D366 100%);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+      border: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      text-transform: none;
+      line-height: 1;
+    }
+
+    .btn-cta:hover,
+    .addcart-full:hover,
+    .btn-primary:hover,
+    .btn:hover,
+    .btn-copy:hover {
+      background-color: #38a135;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    }
+
+    .addcart-full {
+      width: 100%;
+    }
+
+    .btn-ghost,
+    .btn-cta--white {
+      background-color: #fff;
+      color: #000;
+      border: 1px solid #000;
+      box-shadow: none;
+      padding: 18px 24px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 1rem;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-ghost:hover,
+    .btn-cta--white:hover {
+      background-color: #f8fafc;
+      box-shadow: none;
+    }
+
+    .shipping-options {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+      margin-bottom: 24px;
+    }
+
+    .shipping-option {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 16px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      cursor: pointer;
+      background: #fff;
+      transition: all 0.2s ease;
+    }
+
+    .shipping-option:hover {
+      border-color: #cbd5e1;
+      background: #f8fafc;
+    }
+
+    .shipping-option.selected {
+      border-color: #eab308;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(234, 179, 8, 0.08);
+    }
+
+    .shipping-logo-box {
+      width: 48px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-right: 12px;
+      flex-shrink: 0;
+    }
+
+    .shipping-logo-box img {
+      max-width: 100%;
+      max-height: 24px;
+      object-fit: contain;
+    }
+
+    .shipping-logo-box svg {
+      width: 24px;
+      height: 24px;
+      color: #64748b;
+    }
+
+    .shipping-content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .shipping-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+
+    .shipping-desc {
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+
+    .shipping-price-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-left: auto;
+      text-align: right;
+    }
+
+    .shipping-price {
+      font-weight: 800;
+      font-size: 1rem;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+
+    .shipping-price.free {
+      color: #16a34a;
+    }
+
+    .shipping-price.blue {
+      color: #1d4ed8;
+    }
+
+    .shipping-price.red {
+      color: #dc2626;
+    }
+
+    .radio-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .shipping-option.selected .radio-circle {
+      background: #eab308;
+      border-color: #eab308;
+    }
+
+    .summary {
+      background: #fff;
+      padding: 24px;
+      border-radius: 16px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    }
+
+    .review-row {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      margin-top: 40px
+    }
+
+    .summary {
+      flex: 0 0 70%;
+      min-width: 0
+    }
+
+    .payment-column {
+      flex: 0 0 30%;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center
+    }
+
+    #orderSummary {
+      width: 100%;
+      max-width: none
+    }
+
+    @media(max-width:820px) {
+      .review-row {
+        flex-direction: column
+      }
+
+      .summary {
+        flex: 1 1 100%
+      }
+
+      .payment-column {
+        flex: 1 1 100%
+      }
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: .95rem
+    }
+
+    .pay-methods {
+      display: flex;
+      gap: 12px;
+      flex-wrap: nowrap;
+      align-items: stretch;
+      justify-content: space-between;
+      width: 100%;
+      max-width: 380px;
+      margin: 0 auto
+    }
+
+    .pay-card {
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px solid #e6e9ec;
+      background: #fff;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: .98rem;
+      text-align: center;
+      transition: transform .12s ease, box-shadow .12s ease;
+      min-height: 110px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 calc(50% - 6px);
+      max-width: calc(50% - 6px);
+      margin: 0
+    }
+
+    @media(max-width:360px) {
+      .pay-methods {
+        flex-wrap: wrap
+      }
+
+      .pay-card {
+        flex: 1 1 100%;
+        max-width: 100%
+      }
+    }
+
+    .pay-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .06)
+    }
+
+    .pay-card.active {
+      border-color: var(--green);
+      background: linear-gradient(180deg, #eaf7ed, #ecfdf0);
+      box-shadow: 0 12px 36px rgba(70, 193, 66, .08)
+    }
+
+    .btn-cta.disabled {
+      opacity: .6;
+      pointer-events: none
+    }
+
+    #pixControls .addcart-full,
+    #cardArea .btn-primary {
+      max-width: 280px;
+      width: 100%;
+      margin: 12px auto;
+      padding: 14px 18px;
+      font-weight: 900;
+      border-radius: 12px;
+      font-size: 1rem;
+    }
+
+    .hidden {
+      display: none
+    }
+
+    .qr {
+      display: flex;
+      gap: 12px;
+      align-items: center
+    }
+
+    .qr img {
+      width: 160px;
+      height: 160px;
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid #e6e6e6
+    }
+
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 12000
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: 12px;
+      max-width: 420px;
+      width: 92%;
+      padding: 20px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
+      text-align: left
+    }
+
+    .modal-title {
+      font-weight: 900;
+      font-size: 1.05rem;
+      margin-bottom: 8px
+    }
+
+    .modal-body {
+      color: #444;
+      line-height: 1.5;
+      margin-bottom: 14px
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center
+    }
+
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 4px solid #eee;
+      border-top-color: var(--primary);
+      animation: spin 1s linear infinite;
+      margin: 0 auto 12px
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    .modal-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #fff;
+      border: 1px solid #eee;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px
+    }
+
+    .discount-pill {
+      display: inline-block;
+      background: #fff3e0;
+      color: #c97b00;
+      padding: 6px 10px;
+      border-radius: 18px;
+      font-weight: 800;
+      margin: 0 auto 10px;
+      box-shadow: 0 6px 18px rgba(201, 123, 0, .06)
+    }
+
+    .modal-box .modal-title {
+      font-size: 1.05rem;
+      text-align: center;
+      margin-top: 6px
+    }
+
+    .modal-body {
+      font-size: .95rem;
+      text-align: center;
+      color: #444;
+      margin: 10px 0 14px
+    }
+
+    .modal-cta {
+      display: block;
+      width: 100%;
+      text-align: center;
+      margin-top: 6px
+    }
+
+    .note {
+      font-size: .9rem;
+      color: var(--muted)
+    }
+
+    #checkoutForm fieldset {
+      border: none;
+    }
+
+    footer {
+      border-top: 1px solid hsl(0 0% 90%);
+      background-color: hsl(0 0% 100%);
+      padding: 2rem 1rem 3rem;
+      text-align: center;
+      width: 100%;
+      box-sizing: border-box;
+      margin-top: 40px;
+      position: relative;
+      
+    }
+
+    .footer-content {
+      max-width: 48rem;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    @media(min-width: 768px) {
+      .footer-row {
+        flex-direction: row;
+      }
+    }
+
+    .footer-row img {
+      height: 2.5rem;
+      opacity: 0.8;
+    }
+
+    @media(min-width: 768px) {
+      .footer-row img {
+        height: 2.75rem;
+      }
+    }
+
+    .footer-text {
+      font-size: 0.875rem;
+      color: rgba(38, 38, 38, 0.7);
+    }
+
+    .footer-text-small {
+      font-size: 0.6875rem;
+      color: rgba(38, 38, 38, 0.6);
+      margin-top: 0.25rem;
+      line-height: 1.3;
+    }
+
+    body {
+      padding-bottom: 0px
+    }
+  </style>
+  <style>
+    
+    .topbar {
+      background-color: #003366;
+      border-bottom: 2px solid #fcb11b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 0.5rem;
+      z-index: 10002;
+    }
+
+    .topbar .title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    body {
+      padding-top: 50px
+    }
+  </style>
+  <style>
+    
+  </style>
+
+  <script type="text/javascript">
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "vsd5iu6dqx");
+  </script>
+
+</head>
+
+<body>
+  <script>
+
+    try {
+      const active = localStorage.getItem('active_payment');
+      const currentPix = sessionStorage.getItem('current_pix');
+      
+      if (active && currentPix) {
+
+        window.location.replace('pix.html');
+      } else if (active && !currentPix) {
+
+        localStorage.removeItem('active_payment');
+      }
+    } catch (e) {  }
+  </script>
+  <header class="topbar" role="banner" aria-hidden="false">
+    <img src="images/Ativo-1%404x.webp" alt="PoupeGás" width="90" height="30" style="height: 30px; width: auto; aspect-ratio: 120/40; object-fit: contain;">
+  </header>
+  <div class="wrap" role="main">
+    <h1>Finalizar compra</h1>
+    <div class="steps" aria-hidden="true">
+      <div class="step" id="s1-label" data-step="1">
+        <span class="step-number">1</span>
+        <span class="step-label">Destinatário</span>
+      </div>
+      <div class="step" id="s2-label" data-step="2">
+        <span class="step-number">2</span>
+        <span class="step-label">Contato</span>
+      </div>
+      <div class="step" id="s3-label" data-step="3">
+        <span class="step-number">3</span>
+        <span class="step-label">Endereço</span>
+      </div>
+      <div class="step" id="s4-label" data-step="4">
+        <span class="step-number">4</span>
+        <span class="step-label">Resumo</span>
+      </div>
+    </div>
+
+    <form id="checkoutForm" onsubmit="return false;">
+
+      <fieldset data-step="1" id="step-1">
+        <h2 style="margin:0 0 8px">Olá, boas vindas!</h2>
+        <p style="margin:0 0 12px;color:var(--muted)">Quem vai receber o produto?</p>
+        <input id="recipient" name="recipient" required placeholder="Nome completo"
+          onfocus="logProgress('checkout_start')" />
+        <div class="actions" style="flex-direction:column;display:flex;gap:8px;align-items:stretch">
+          <button class="addcart-full btn-cta btn-cta--green" type="button" id="s1-next"
+            style="width:100%;max-width:420px;margin:0 auto;text-align:center">Próximo →</button>
+          <button class="btn" type="button" id="s1-back"
+            style="width:100%;max-width:420px;margin:0 auto;background:#ffffff !important;color:#333 !important;border:1px solid #ddd !important;font-weight:700 !important;padding:15px !important;border-radius:10px !important;">Voltar</button>
+        </div>
+      </fieldset>
+
+      <fieldset data-step="2" id="step-2" class="hidden">
+        <h2 style="margin:0 0 8px"><span id="firstNameLabel"></span>, informe seu e‑mail e seu WhatsApp</h2>
+        <p style="margin:0 0 12px;color:var(--muted)">Precisamos do contato para avisos sobre o envio e confirmação do
+          pedido.</p>
+        <label for="email">E‑mail</label>
+        <input id="email" name="email" type="email" placeholder="seu@email.com" />
+        <label for="whatsapp">WhatsApp</label>
+        <input id="whatsapp" name="whatsapp" placeholder="(00) 9 0000-0000" />
+        <div style="margin-top:8px;display:flex;justify-content:flex-start">
+          <button class="btn" type="button" id="s2-back"
+            style="background:#ffffff !important;color:#333 !important;border:1px solid #ddd !important;font-weight:700 !important;padding:8px 20px !important;border-radius:8px !important;">←
+            Voltar</button>
+        </div>
+        <div class="actions" style="justify-content:center;margin-top:8px">
+          <button class="addcart-full btn-cta btn-cta--green" type="button" id="s2-next"
+            style="width:100%;max-width:420px;text-align:center">Próximo →</button>
+        </div>
+      </fieldset>
+
+      <fieldset data-step="3" id="step-3" class="hidden">
+        <h2 style="margin:0 0 8px">Qual o endereço de entrega, <span id="firstName3"></span>?</h2>
+        <p style="margin:0 0 12px;color:var(--muted)">Informe o CEP abaixo</p>
+        <div class="row">
+          <input id="cep" name="cep" placeholder="00000-000" />
+        </div>
+        <div id="cepStatus" style="display:none;margin-top:8px;color:#d9534f;font-size:.95rem"></div>
+        <div id="addressFields" style="display:none;margin-top:12px">
+          <label for="address">Endereço</label>
+          <input id="address" name="address" placeholder="Rua, número, complemento" />
+          <div class="row">
+            <input id="neighborhood" name="neighborhood" placeholder="Bairro" />
+            <input id="city" name="city" placeholder="Cidade" />
+          </div>
+          <div class="row" style="align-items:center">
+            <input id="state" name="state" placeholder="UF" />
+            <input id="number" name="number" placeholder="Número" />
+          </div>
+
+          <div style="margin-top:24px;display:flex;align-items:center;gap:8px">
+            <svg style="width:20px;height:20px;color:#333" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <h3 style="margin:0;font-family:'Inter',sans-serif;font-size:1.1rem;font-weight:700">Opções de Frete</h3>
+          </div>
+          <div class="shipping-options" id="shippingOptionsContainer">
+            
+            <label class="shipping-option selected" tabindex="0">
+              <input type="radio" name="shipping" value="0.00" data-label="Retire em nossa loja Física"
+                style="display:none" checked>
+              <div class="shipping-logo-box">
+                <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.242-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div class="shipping-content">
+                <div class="shipping-title">Retire em nossa loja Física</div>
+                <div class="shipping-desc">Rua Oswaldo Arouca, 456, Vila Formosa, São Paulo, SP, 03363-000</div>
+              </div>
+              <div class="shipping-price-box">
+                <span class="shipping-price free">Grátis</span>
+                <div class="radio-circle"></div>
+              </div>
+            </label>
+
+            <label class="shipping-option" tabindex="0">
+              <input type="radio" name="shipping" value="0.00" data-label="Frete Grátis (Jadlog)" style="display:none">
+              <div class="shipping-logo-box">
+                <img src="assets/jadlog.webp" alt="Jadlog" width="256" height="256">
+              </div>
+              <div class="shipping-content">
+                <div class="shipping-title">Frete Grátis (Jadlog)</div>
+                <div class="shipping-desc">De 10 - 18 dias</div>
+              </div>
+              <div class="shipping-price-box">
+                <span class="shipping-price free">Grátis</span>
+                <div class="radio-circle"></div>
+              </div>
+            </label>
+
+            <label class="shipping-option" tabindex="0">
+              <input type="radio" name="shipping" value="9.90" data-label="Frete Normal (PAC)" style="display:none">
+              <div class="shipping-logo-box">
+                <img src="assets/correios.webp" alt="Correios PAC" width="500" height="104" style="max-height: 24px; width: auto;">
+              </div>
+              <div class="shipping-content">
+                <div class="shipping-title">Frete Normal (PAC)</div>
+                <div class="shipping-desc">De 5 - 7 dias</div>
+              </div>
+              <div class="shipping-price-box">
+                <span class="shipping-price blue">R$ 9,90</span>
+                <div class="radio-circle"></div>
+              </div>
+            </label>
+
+            <label class="shipping-option" tabindex="0">
+              <input type="radio" name="shipping" value="24.90" data-label="Frete Expresso (SEDEX)"
+                style="display:none">
+              <div class="shipping-logo-box">
+                <img src="assets/correios.webp" width="500" height="104" style="max-height:24px; width: auto;" alt="SEDEX">
+              </div>
+              <div class="shipping-content">
+                <div class="shipping-title">Frete Expresso (SEDEX)</div>
+                <div class="shipping-desc">De 1 - 3 dias</div>
+              </div>
+              <div class="shipping-price-box">
+                <span class="shipping-price red">R$ 24,90</span>
+                <div class="radio-circle"></div>
+              </div>
+            </label>
+          </div>
+        </div>
+        <div style="margin-top:8px;display:flex;justify-content:flex-start">
+          <button class="btn" type="button" id="s3-back"
+            style="background:#ffffff !important;color:#333 !important;border:1px solid #ddd !important;font-weight:700 !important;padding:8px 20px !important;border-radius:8px !important;">←
+            Voltar</button>
+        </div>
+        <div class="actions" style="justify-content:center;margin-top:8px">
+          <button class="addcart-full btn-cta btn-cta--green" type="button" id="s3-next"
+            style="width:100%;max-width:420px;text-align:center">Próximo →</button>
+        </div>
+      </fieldset>
+
+      <fieldset data-step="4" id="step-4" class="hidden">
+        
+        <div id="reviewNoteTop" style="margin-bottom:12px;color:#333;font-weight:700"></div>
+        <div class="review-row">
+          <div class="summary" id="orderSummary">
+            <h3
+              style="font-family:'Inter',sans-serif;font-size:1.25rem;font-weight:800;color:#0f172a;margin:0 0 16px;display:flex;align-items:center;gap:8px">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" style="color:#475569">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+              Resumo do pedido
+            </h3>
+            <div id="orderHeader"
+              style="margin-bottom:20px;padding:16px;border:1px solid #f1f5f9;border-radius:12px;background:#f8fafc">
+              
+            </div>
+            <div id="itemsList">—</div>
+
+            <div id="couponBlock" style="margin-top:16px; display:flex; gap:8px;">
+              <input id="couponInput" type="text" placeholder="Código de desconto"
+                style="flex:1; padding:10px 14px; border:1px solid #e2e8f0; border-radius:8px; font-size:0.95rem; text-transform:uppercase;">
+              <button type="button" id="applyCouponBtn"
+                style="padding:10px 16px; background:#0f172a; color:#fff; border:none; border-radius:8px; font-weight:600; cursor:pointer; font-size:0.95rem;">Aplicar</button>
+            </div>
+            <div id="couponMessage" style="font-size:0.85rem; margin-top:6px; display:none;"></div>
+
+            <div id="totals" style="display:none"></div>
+          </div>
+
+          <div class="payment-column">
+            
+          </div>
+        </div>
+        
+        <div style="margin-top:12px;text-align:center">
+          <div class="muted">Escolha a forma de pagamento</div>
+          <div class="pay-methods" id="payMethods"
+            style="margin:12px auto;max-width:420px;display:flex;gap:12px;justify-content:center">
+            <div class="pay-card" data-method="pix" id="pay-pix">PIX</div>
+            <div class="pay-card" data-method="card" id="pay-card">Cartão de Crédito</div>
+          </div>
+
+          <div id="pixArea" class="hidden" style="margin-top:12px;max-width:420px;margin-left:auto;margin-right:auto">
+            <div class="muted">Gere o PIX — copie o código ou use o QR</div>
+            <div class="qr" id="pixBox"></div>
+            <div class="note" id="pixNote">Ao confirmar, aguardaremos a confirmação automática do pagamento.</div>
+          </div>
+
+          <div id="cardArea" class="hidden" style="margin-top:12px;max-width:420px;margin-left:auto;margin-right:auto">
+            <div style="margin-top:10px">
+              <label for="card_cpf"
+                style="display:block;font-weight:700;color:var(--muted);margin-bottom:6px">CPF</label>
+              <input id="card_cpf" name="card_cpf" placeholder="000.000.000-00" inputmode="numeric" maxlength="14" />
+
+              <label for="card_name" style="display:block;font-weight:700;color:var(--muted);margin:8px 0 6px">Nome no
+                cartão</label>
+              <input id="card_name" name="card_name" placeholder="Nome como no cartão" />
+
+              <label for="card_number" style="display:block;font-weight:700;color:var(--muted);margin:8px 0 6px">Número
+                do cartão</label>
+              <input id="card_number" name="card_number" placeholder="0000 0000 0000 0000" inputmode="numeric"
+                maxlength="19" />
+
+              <div class="row" style="margin-top:8px">
+                <div><label for="card_expiry"
+                    style="display:block;font-weight:700;color:var(--muted);margin-bottom:6px">Validade
+                    (MM/AA)</label><input id="card_expiry" name="card_expiry" placeholder="MM/AA" maxlength="5" /></div>
+                <div><label for="card_cvv"
+                    style="display:block;font-weight:700;color:var(--muted);margin-bottom:6px">CVV</label><input
+                    id="card_cvv" name="card_cvv" placeholder="123" maxlength="4" inputmode="numeric" /></div>
+              </div>
+              
+              <div style="margin-top:8px">
+                <label for="card_installments" style="display:block;font-weight:700;color:var(--muted);margin-bottom:6px">Parcelamento</label>
+                <select id="card_installments" name="card_installments" style="width:100%;padding:12px;border-radius:8px;border:1px solid #e6e9ec;font-size:1rem;">
+                  <option value="1">1x de R$ 0,00</option>
+                </select>
+              </div>
+
+              <div class="actions" style="margin-top:12px;justify-content:center">
+                <button id="cardFinalizeBtn" class="addcart-full btn-cta btn-cta--green" type="button"
+                  style="width:100%;max-width:420px">FINALIZAR PAGAMENTO</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px" class="actions">
+          <button class="btn" type="button" id="s4-back"
+            style="background:#ffffff !important;color:#333 !important;border:1px solid #ddd !important;font-weight:700 !important;padding:8px 20px !important;border-radius:8px !important;">←
+            Voltar</button>
+        </div>
+      </fieldset>
+
+    </form>
+  </div>
+  <footer>
+    <div class="footer-content">
+      <div class="footer-row">
+        <span class="footer-text">Site seguro:</span>
+        <img src="assets/selos-rodape.webp" alt="Compra Segura" class="mb-4" width="524" height="110" style="height: 40px; width: auto; opacity: 0.8;">
+        <span class="footer-text" style="display:none; margin: 0 4px;" id="pipe-sep">|</span>
+        <span class="footer-text">CNPJ 26.682.422/0001-88</span>
+      </div>
+      <div class="footer-text" style="margin-top:8px;">
+        © 2026 PoupeGás – Todos os direitos reservados.
+      </div>
+      <p class="footer-text-small">
+        Rua Oswaldo Arouca, 456, Vila Formosa, São Paulo-SP, 03363-000.
+      </p>
+    </div>
+  </footer>
+  <style>
+    @media(min-width: 768px) {
+      #pipe-sep {
+        display: inline-block !important;
+        color: rgba(38, 38, 38, 0.4);
+      }
+    }
+  </style>
+  <script>
+
+    const steps = [1, 2, 3, 4];
+    let current = 1;
+
+    (function () {
+      window.trackVisitor = () => fetch('api/track-visitor.json', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ page: 'checkout_step_' + (current || 1) })
+      }).catch(() => { });
+      window.trackVisitor();
+      setInterval(window.trackVisitor, 60000); // Pulse every minute
+    })();
+
+    function showStep(n) {
+      if (n === 4) {
+        const order = getOrder();
+        if (!order.total || order.total <= 0) {
+          alert("Seu carrinho está vazio. Adicione produtos para continuar.");
+          return showStep(1);
+        }
+      }
+      current = n;
+      steps.forEach(s => {
+
+        const panel = document.querySelector('fieldset[data-step="' + s + '"]');
+        const label = document.getElementById('s' + s + '-label');
+        if (panel) {
+          if (s === n) { panel.classList.remove('hidden'); } else { panel.classList.add('hidden'); }
+        }
+        if (label) {
+          if (s === n) label.classList.add('active'); else label.classList.remove('active');
+        }
+      });
+
+      if (n === 2) {
+        const full = (document.getElementById('recipient')?.value || '').trim();
+        const first = full.split(/\s+/)[0] || 'amigo';
+        const el = document.getElementById('firstNameLabel');
+        if (el) el.textContent = first;
+      }
+
+      if (n === 3) {
+        const full = (document.getElementById('recipient')?.value || '').trim();
+        const first = full.split(/\s+/)[0] || 'amigo';
+        const el3 = document.getElementById('firstName3');
+        if (el3) el3.textContent = first;
+      }
+
+      if (n === 4) {
+        const full = (document.getElementById('recipient')?.value || '').trim();
+        const first = full.split(/\s+/)[0] || '';
+        const note = document.getElementById('reviewNoteTop');
+        if (note) {
+          const text = first ? (first + ', revise seu pedido antes do pagamento, verifique dados e itens.') : 'Revise seu pedido antes do pagamento, verifique dados e itens.';
+          note.innerHTML = '<h2 style="margin:0 0 8px">' + text + '</h2>';
+        }
+
+        const old = document.getElementById('reviewNote');
+        if (old) old.textContent = '';
+      }
+
+      if (typeof window.trackVisitor === 'function') window.trackVisitor();
+    }
+
+    let currentCheckoutId = sessionStorage.getItem('current_checkout_id');
+    if (!currentCheckoutId) {
+      currentCheckoutId = 'order-' + Date.now() + '-' + Math.floor(Math.random() * 1000);
+      sessionStorage.setItem('current_checkout_id', currentCheckoutId);
+    }
+
+    async function logProgress(event = 'step_completed') {
+      try {
+        const order = getOrder();
+        const recipient = document.getElementById('recipient')?.value || '';
+        const email = document.getElementById('email')?.value || '';
+        const phone = document.getElementById('whatsapp')?.value || document.getElementById('phone')?.value || '';
+
+        const params = new URLSearchParams(window.location.search);
+        const tracking = {};
+        for (const [key, value] of params.entries()) tracking[key] = value;
+        try {
+          const saved = JSON.parse(sessionStorage.getItem('utm_params') || localStorage.getItem('utm_params') || '{}');
+          Object.assign(tracking, saved);
+        } catch (e) { }
+
+        await fetch('api/log-checkout.json', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            event: event,
+            external_id: currentCheckoutId,
+            recipient: recipient,
+            email: email,
+            phone: phone,
+            items: order.items,
+            products: (order.items || []).map(item => ({
+              id: item.id,
+              name: item.title,
+              quantity: item.qty,
+              priceInCents: Math.round((Number(item.price) || (item.qty * (item.unit || 0))) * 100)
+            })),
+            amount: order.total,
+            shipping: order.shippingLabel || 'Padrão',
+            trackingParameters: tracking
+          })
+        });
+      } catch (e) {
+        if (window.console) console.error('Log progress error', e); // Hardened console access
+      }
+    }
+
+    const s1Next = document.getElementById('s1-next');
+    if (s1Next) {
+      s1Next.addEventListener('click', () => {
+        const order = getOrder();
+        if (!order.total || order.total <= 0) {
+          alert('Seu carrinho está vazio. Adicione produtos para continuar.');
+          return;
+        }
+        const rec = document.getElementById('recipient');
+        const recipient = rec ? rec.value.trim() : '';
+        if (!recipient) { alert('Informe o nome do destinatário'); return; }
+        showStep(2);
+        logProgress('step_1_completed');
+      });
+    }
+
+    const s1Back = document.getElementById('s1-back');
+    if (s1Back) {
+      s1Back.addEventListener('click', () => {
+        if (window.history && window.history.length > 1) window.history.back(); else window.location.href = 'index-2.html';
+      });
+    }
+
+    const s2Back = document.getElementById('s2-back');
+    if (s2Back) s2Back.addEventListener('click', () => showStep(1));
+    const s2Next = document.getElementById('s2-next');
+    if (s2Next) {
+      s2Next.addEventListener('click', () => {
+        showStep(3);
+        logProgress('step_2_completed');
+      });
+    }
+    const s3Back = document.getElementById('s3-back');
+    if (s3Back) s3Back.addEventListener('click', () => showStep(2));
+
+    const s3Next = document.getElementById('s3-next');
+    if (s3Next) {
+      s3Next.addEventListener('click', () => {
+
+        const addrField = document.getElementById('address');
+        if (addrField && !addrField.value.trim()) { alert('Preencha o endereço'); return; }
+        buildOrderHeader();
+        buildSummary();
+        showStep(4);
+        logProgress('step_3_completed');
+      });
+    }
+
+    const s4Back = document.getElementById('s4-back');
+    if (s4Back) s4Back.addEventListener('click', () => showStep(3));
+
+    function speak(msg, timeout = 2500) {
+      let el = document.getElementById('chatSpeak');
+      if (!el) {
+        el = document.createElement('div');
+        el.id = 'chatSpeak';
+        el.style.position = 'fixed';
+        el.style.top = '80px';
+        el.style.left = '50%';
+        el.style.transform = 'translateX(-50%)';
+        el.style.background = 'rgba(0,0,0,0.75)';
+        el.style.color = '#fff';
+        el.style.padding = '8px 12px';
+        el.style.borderRadius = '8px';
+        el.style.zIndex = 10050;
+        document.body.appendChild(el);
+      }
+      el.textContent = msg;
+      el.style.display = 'block';
+      if (timeout > 0) {
+        setTimeout(() => {
+          if (el) el.style.display = 'none'; // Hardened: Ensure element still exists
+        }, timeout);
+      }
+    }
+
+    let lastCep = '';
+    async function fetchAndFillCep(cep) {
+      if (!cep || cep.length !== 8) return;
+      if (cep === lastCep) return;
+      lastCep = cep;
+      const statusEl = document.getElementById('cepStatus');
+      const addressFields = document.getElementById('addressFields');
+      if (statusEl) statusEl.style.display = 'none';
+
+      try {
+        // Tenta ViaCEP primeiro
+        const res = await fetch('https://viacep.com.br/ws/' + cep + '/json/');
+        const j = await res.json();
+        
+        if (!j.erro) {
+          fillAddressFields(j.logradouro, j.bairro, j.localidade, j.uf);
+          return;
+        }
+        
+        // Se ViaCEP der erro, tenta BrasilAPI (Contingência 1)
+        const res2 = await fetch('https://brasilapi.com.br/api/cep/v1/' + cep);
+        if (res2.ok) {
+          const j2 = await res2.json();
+          fillAddressFields(j2.street, j2.neighborhood, j2.city, j2.state);
+          return;
+        }
+
+        // Se ambos falharem, permite preenchimento manual
+        enableManualFill("CEP não encontrado. Por favor, preencha o endereço manualmente.");
+
+      } catch (err) {
+        // Fallback para erro de rede/fetch na primeira tentativa
+        try {
+          const res2 = await fetch('https://brasilapi.com.br/api/cep/v1/' + cep);
+          if (res2.ok) {
+            const j2 = await res2.json();
+            fillAddressFields(j2.street, j2.neighborhood, j2.city, j2.state);
+            return;
+          }
+        } catch(e) {}
+        
+        enableManualFill("Não foi possível carregar o endereço automaticamente. Preencha manualmente.");
+      }
+    }
+
+    function fillAddressFields(street, neighborhood, city, state) {
+      const addrField = document.getElementById('address');
+      const neighField = document.getElementById('neighborhood');
+      const cityField = document.getElementById('city');
+      const stateField = document.getElementById('state');
+      const addressFields = document.getElementById('addressFields');
+      const statusEl = document.getElementById('cepStatus');
+
+      if (addrField) addrField.value = street || '';
+      if (neighField) neighField.value = neighborhood || '';
+      if (cityField) cityField.value = city || '';
+      if (stateField) stateField.value = state || '';
+
+      if (addressFields) addressFields.style.display = 'block';
+      if (statusEl) statusEl.style.display = 'none';
+
+      const num = document.getElementById('number');
+      if (num) {
+        num.focus();
+        if (num.select) num.select();
+      }
+    }
+
+    function enableManualFill(message) {
+      const statusEl = document.getElementById('cepStatus');
+      const addressFields = document.getElementById('addressFields');
+      
+      if (statusEl) {
+        statusEl.style.display = 'block';
+        statusEl.style.background = '#fff8e1';
+        statusEl.style.color = '#8a6d3b';
+        statusEl.style.padding = '12px';
+        statusEl.style.borderRadius = '8px';
+        statusEl.style.border = '1px solid #ffe082';
+        statusEl.style.marginBottom = '15px';
+        statusEl.style.fontSize = '0.9rem';
+        statusEl.innerHTML = '⚠️ ' + message;
+      }
+      
+      if (addressFields) {
+        addressFields.style.display = 'block';
+        const addrField = document.getElementById('address');
+        if (addrField) addrField.focus();
+      }
+    }
+
+    const cepEl = document.getElementById('cep');
+    if (cepEl) {
+      cepEl.addEventListener('input', function () {
+        const cep = (this.value || '').replace(/\D/g, '');
+        if (cep.length === 8) {
+          fetchAndFillCep(cep);
+        } else {
+
+          const fields = document.getElementById('addressFields');
+          if (fields) fields.style.display = 'none';
+          const statusEl = document.getElementById('cepStatus');
+          if (statusEl) { statusEl.style.display = 'none'; statusEl.textContent = ''; }
+        }
+      });
+    }
+
+    let currentShippingValue = 0.00;
+    let currentShippingLabel = "Retire em nossa loja Física";
+    let isCouponApplied = false;
+
+    function getOrder() {
+      let items = [];
+      try {
+        const raw = sessionStorage.getItem('cart_items');
+        items = raw ? JSON.parse(raw) : [];
+      } catch (e) {
+        if (window.console) console.error('Cart parse error', e);
+        items = [];
+      }
+
+      let subtotal = (items || []).reduce((s, it) => s + (Number(it.price || (it.qty * (it.unit || 0))) || 0), 0);
+
+      let discountAmount = 0;
+      if (isCouponApplied) {
+        discountAmount = subtotal * 0.97;
+      }
+
+      let total = subtotal - discountAmount + currentShippingValue;
+      
+      let shippingEstimate = '';
+      const selectedOption = document.querySelector('.shipping-option.selected');
+      if (selectedOption) {
+        const estEl = selectedOption.querySelector('.shipping-estimated');
+        if (estEl) shippingEstimate = estEl.textContent;
+      }
+
+      return { 
+        items: items || [], 
+        subtotal, 
+        discountAmount, 
+        total: +total.toFixed(2), 
+        shippingLabel: currentShippingLabel, 
+        shippingValue: currentShippingValue,
+        shippingEstimate: shippingEstimate
+      };
+    }
+
+    function buildSummary() {
+      const order = getOrder();
+      let html = '';
+      if (order.items.length === 0) {
+        html = '<div style="text-align:center;padding:24px;color:#94a3b8">Nenhum item no carrinho.</div>';
+      } else {
+        html = '<div style="display:flex;flex-direction:column;gap:16px;margin-bottom:16px;">';
+        html += order.items.map(it => {
+          const itemTotal = Number(it.price || (it.qty * (it.unit || 0))) || 0;
+          const thumb = it.thumb ? '<div style="flex-shrink:0;width:64px;height:64px;background:#f8fafc;border-radius:8px;border:1px solid #f1f5f9;overflow:hidden;margin-right:12px"><img src="' + it.thumb + '" style="width:100%;height:100%;object-fit:contain" alt=""></div>' : '';
+          return '<div style="display:flex;align-items:center;">' + thumb +
+            '<div style="flex:1"><div style="font-weight:700;color:#0f172a;font-size:0.95rem;line-height:1.3">' + it.title + '</div></div>' +
+            '<div style="font-weight:700;color:#0f172a;font-size:0.95rem">R$ ' + itemTotal.toFixed(2).replace('.', ',') + '</div></div>';
+        }).join('');
+        html += '</div>';
+
+        html += '<div style="border-top:1px solid #e2e8f0;padding-top:16px;display:flex;flex-direction:column;gap:12px">';
+
+        html += '<div style="display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:#475569"><span>Subtotal</span><span style="font-weight:600;color:#0f172a">R$ ' + order.subtotal.toFixed(2).replace('.', ',') + '</span></div>';
+
+        if (order.discountAmount > 0) {
+          html += '<div style="display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:#16a34a"><span>Desconto (97%)</span><span style="font-weight:600;">- R$ ' + order.discountAmount.toFixed(2).replace('.', ',') + '</span></div>';
+        }
+
+        html += '<div style="display:flex;justify-content:space-between;align-items:center;font-size:0.95rem;color:#475569"><span>' + order.shippingLabel + '</span><span style="font-weight:600;color:' + (order.shippingValue === 0 ? '#16a34a' : '#0f172a') + '">' + (order.shippingValue === 0 ? 'Grátis' : 'R$ ' + order.shippingValue.toFixed(2).replace('.', ',')) + '</span></div>';
+        
+        if (order.shippingEstimate) {
+          html += '<div style="font-size:0.8rem;color:#64748b;margin-top:-8px;margin-bottom:4px">' + order.shippingEstimate + '</div>';
+        }
+
+        html += '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:4px;font-size:1.15rem;font-weight:800;color:var(--green)"><span>Total</span><span>R$ ' + order.total.toFixed(2).replace('.', ',') + '</span></div>';
+
+        html += '</div>';
+      }
+
+      document.getElementById('itemsList').innerHTML = html;
+      updateInstallments(order.total);
+      const oldTotals = document.getElementById('totals');
+      if (oldTotals) oldTotals.style.display = 'none';
+    }
+
+    function buildOrderHeader() {
+      const recipient = document.getElementById('recipient')?.value || '';
+      const address = document.getElementById('address')?.value || '';
+      const number = document.getElementById('number')?.value || '';
+      const neighborhood = document.getElementById('neighborhood')?.value || '';
+      const city = document.getElementById('city')?.value || '';
+      const state = document.getElementById('state')?.value || '';
+      const header = document.getElementById('orderHeader');
+      if (!header) return;
+      header.innerHTML = ''
+        + '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid #e2e8f0">'
+        + '<div><div style="font-size:0.75rem;font-weight:700;color:#64748b;text-transform:uppercase;letter-spacing:0.5px">Destinatário</div><div style="font-weight:700;font-size:0.95rem;color:#0f172a;margin-top:2px" id="orderRecipientText">' + (recipient || '—') + '</div></div>'
+        + '<div><button id="editRecipientBtn" style="background:none;border:none;color:#3b82f6;font-size:0.85rem;font-weight:600;cursor:pointer;padding:4px 8px;border-radius:4px" onmouseover="this.style.background=\'#eff6ff\'" onmouseout="this.style.background=\'none\'">Editar</button></div>'
+        + '</div>'
+        + '<div style="display:flex;justify-content:space-between;align-items:flex-start">'
+        + '<div>'
+        + '<div style="font-size:0.75rem;font-weight:700;color:#64748b;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px">Endereço de Entrega</div>'
+        + '<div style="color:#334155;font-size:0.95rem;line-height:1.4">' + (address ? address + (number ? ', ' + number : '') : 'Endereço não informado') + '</div>'
+        + '<div style="color:#64748b;font-size:0.85rem;margin-top:2px">' + (neighborhood ? neighborhood : '') + (city ? (neighborhood ? ' — ' : '') + city + (state ? ' / ' + state : '') : '') + '</div>'
+        + '</div>'
+        + '<div><button id="editAddressBtn" style="background:none;border:none;color:#3b82f6;font-size:0.85rem;font-weight:600;cursor:pointer;padding:4px 8px;border-radius:4px" onmouseover="this.style.background=\'#eff6ff\'" onmouseout="this.style.background=\'none\'">Editar</button></div>'
+        + '</div>';
+
+      setTimeout(() => {
+        const b = document.getElementById('editRecipientBtn'); if (b) { b.addEventListener('click', () => { showStep(1); document.getElementById('recipient').focus(); }); }
+        const ba = document.getElementById('editAddressBtn'); if (ba) { ba.addEventListener('click', () => { showStep(3); document.getElementById('cep').focus(); }); }
+      }, 10);
+    }
+
+    // Cálculo dinâmico de frete
+    (function initShippingEstimates() {
+      const options = document.querySelectorAll('.shipping-option');
+      const now = new Date();
+      
+      const formatEstimate = (min, max) => {
+        const dMin = new Date(now);
+        dMin.setDate(now.getDate() + min);
+        const dMax = new Date(now);
+        dMax.setDate(now.getDate() + max);
+        const f = d => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
+        return `Chega entre ${f(dMin)} e ${f(dMax)}`;
+      };
+
+      options.forEach(opt => {
+        const desc = opt.querySelector('.shipping-desc');
+        if (desc && desc.textContent.includes('dias')) {
+          const matches = desc.textContent.match(/(\d+)\s*[-]\s*(\d+)/);
+          if (matches) {
+            const min = parseInt(matches[1]);
+            const max = parseInt(matches[2]);
+            const estimate = formatEstimate(min, max);
+            
+            const estDiv = document.createElement('div');
+            estDiv.className = 'shipping-estimated';
+            estDiv.style.width = '100%';
+            estDiv.style.fontSize = '0.75rem';
+            estDiv.style.color = '#16a34a';
+            estDiv.style.fontWeight = '600';
+            estDiv.style.marginTop = '8px';
+            estDiv.style.paddingLeft = '60px'; // Alinhado com o texto, ignorando o logo
+            estDiv.textContent = estimate;
+            opt.appendChild(estDiv);
+          }
+        }
+      });
+    })();
+
+    document.querySelectorAll('.shipping-option').forEach(option => {
+      option.addEventListener('click', function () {
+
+        document.querySelectorAll('.shipping-option').forEach(o => o.classList.remove('selected'));
+
+        this.classList.add('selected');
+
+        const input = this.querySelector('input[type="radio"]');
+        if (input) {
+          input.checked = true;
+          currentShippingValue = parseFloat(input.value) || 0;
+          currentShippingLabel = input.getAttribute('data-label') || '';
+        }
+      });
+    });
+
+    document.querySelectorAll('.pay-card').forEach(card => {
+      card.addEventListener('click', function () {
+
+        const order = getOrder();
+        if (!order.total || order.total <= 0) {
+          alert("Seu carrinho está vazio.");
+          window.location.href = "index-2.html";
+          return;
+        }
+
+        const method = this.getAttribute('data-method');
+        if (method === 'pix') {
+          document.getElementById('pixArea').classList.remove('hidden');
+          document.getElementById('cardArea').classList.add('hidden');
+
+          createPix();
+        } else if (method === 'card') {
+
+          document.getElementById('cardArea').classList.remove('hidden');
+          document.getElementById('pixArea').classList.add('hidden');
+        }
+      });
+    });
+
+    function generateCPF() {
+      const nums = [];
+      for (let i = 0; i < 9; i++) nums.push(Math.floor(Math.random() * 10));
+      let sum = 0;
+      for (let i = 0; i < 9; i++) sum += nums[i] * (10 - i);
+      let d1 = (sum % 11) < 2 ? 0 : 11 - (sum % 11);
+      nums.push(d1);
+      sum = 0;
+      for (let i = 0; i < 10; i++) sum += nums[i] * (11 - i);
+      let d2 = (sum % 11) < 2 ? 0 : 11 - (sum % 11);
+      nums.push(d2);
+      const s = nums.join('');
+      return s.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, '$1.$2.$3-$4');
+    }
+
+    function updateInstallments(total) {
+      const select = document.getElementById('card_installments');
+      if (!select) return;
+      
+      let options = '';
+      for (let i = 1; i <= 12; i++) {
+        const val = total / i;
+        options += '<option value="' + i + '">' + i + 'x de R$ ' + val.toFixed(2).replace('.', ',') + '</option>';
+      }
+      select.innerHTML = options;
+    }
+
+    async function createPix() {
+      const order = getOrder();
+      if (!order.total || order.total <= 0) {
+        alert("Carrinho vazio. Adicione produtos para continuar.");
+        window.location.href = "index-2.html";
+        return;
+      }
+      const recipient = document.getElementById('recipient')?.value || '';
+      const email = document.getElementById('email')?.value || '';
+      const phoneField = document.getElementById('whatsapp') || document.getElementById('phone');
+      const phoneValue = phoneField ? (phoneField.value || '') : '';
+      const cpfField = document.getElementById('cpf') || document.getElementById('card_cpf');
+      const documentValue = cpfField ? (cpfField.value || '') : '';
+
+      const cpfToSend = (documentValue && documentValue.replace(/\D/g, '').length >= 11) ? documentValue : generateCPF();
+
+      const body = {
+        amount: Number(order.total || 0),
+        description: 'Pagamento do pedido',
+        customer: {
+          name: recipient,
+          document: cpfToSend,
+          email: email,
+          phone: phoneValue
+        },
+        external_id: currentCheckoutId,
+        shipping: order.shippingLabel || 'Padrão',
+        trackingParameters: (function () {
+          const params = new URLSearchParams(window.location.search);
+          const tracking = {};
+
+          for (const [key, value] of params.entries()) {
+            tracking[key] = value;
+          }
+
+          try {
+            const saved = sessionStorage.getItem('utm_params');
+            if (saved) {
+              const obj = JSON.parse(saved);
+              Object.assign(tracking, obj);
+            }
+          } catch (e) { }
+
+          try {
+            const saved = localStorage.getItem('utm_params');
+            if (saved) {
+              const obj = JSON.parse(saved);
+              Object.assign(tracking, obj);
+            }
+          } catch (e) { }
+
+          try {
+
+            const utmifyStorage = localStorage.getItem('utmify_params') || localStorage.getItem('__utmify_data');
+            if (utmifyStorage) {
+              const obj = JSON.parse(utmifyStorage);
+              Object.assign(tracking, obj);
+            }
+          } catch (e) { }
+
+          try {
+            const getCookie = (name) => {
+              const value = `; ${document.cookie}`;
+              const parts = value.split(`; ${name}=`);
+              if (parts.length === 2) return parts.pop().split(';').shift();
+            };
+            
+            // Prioridade para o que está na URL (repassado pelos redirecionamentos)
+            const params = new URLSearchParams(window.location.search);
+            const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'src', 'sck', 'xcod', 'fbc', 'fbp'];
+            utmKeys.forEach(k => {
+              if (params.has(k)) tracking[k] = params.get(k);
+            });
+
+            // Fallback para cookies e localStorage se não estiver na URL
+            if (!tracking.xcod) { 
+              const xcod = getCookie('utmify_xcod') || getCookie('xcod') || localStorage.getItem('utmify_xcod') || localStorage.getItem('xcod'); 
+              if (xcod) tracking.xcod = xcod; 
+            }
+            if (!tracking.sck) { 
+              const sck = getCookie('utmify_sck') || getCookie('sck') || localStorage.getItem('utmify_sck') || localStorage.getItem('sck'); 
+              if (sck) tracking.sck = sck; 
+            }
+            if (!tracking.fbc) { const fbc = getCookie('_fbc') || getCookie('fbc'); if (fbc) tracking.fbc = fbc; }
+            if (!tracking.fbp) { const fbp = getCookie('_fbp') || getCookie('fbp'); if (fbp) tracking.fbp = fbp; }
+          } catch (e) { }
+
+          if (Object.keys(tracking).length > 0) {
+            sessionStorage.setItem('utm_params', JSON.stringify(tracking));
+            localStorage.setItem('utm_params', JSON.stringify(tracking));
+          }
+
+          return tracking;
+        })(),
+        products: (order.items || []).map(item => ({
+          id: item.id || 'poupegas-main',
+          sku: item.id || 'poupegas-main',
+          name: item.title,
+          quantity: item.qty,
+          priceInCents: Math.round(item.price * 100)
+        })),
+        productName: (order.items && order.items.length > 0) ? order.items[0].title : 'Produto PoupeGás'
+      };
+
+      // Auxílio ao pixel: Adiciona elementos ocultos para scraping do script utmify
+      try {
+        const existingContainer = document.getElementById('utmify-pixel-helper');
+        if (existingContainer) existingContainer.remove();
+        
+        const helper = document.createElement('div');
+        helper.id = 'utmify-pixel-helper';
+        helper.style.display = 'none';
+        
+        (order.items || []).forEach(item => {
+          const p = document.createElement('div');
+          p.className = 'utmify-product';
+          p.setAttribute('data-id', item.id || 'poupegas-main');
+          p.setAttribute('data-name', item.title);
+          p.setAttribute('data-price', item.price);
+          p.textContent = item.title;
+          helper.appendChild(p);
+        });
+        document.body.appendChild(helper);
+      } catch (e) { }
+
+      try {
+        const raw = sessionStorage.getItem('checkout_form');
+        const obj = raw ? JSON.parse(raw) : {};
+        obj.card_cpf = cpfToSend;
+        obj._saved_at = Date.now();
+        sessionStorage.setItem('checkout_form', JSON.stringify(obj));
+      } catch (e) {  }
+
+      const pixNote = document.getElementById('pixNote');
+      if (!document.getElementById('pixLoadingOverlay')) {
+        const ov = document.createElement('div');
+        ov.className = 'modal-overlay';
+        ov.id = 'pixLoadingOverlay';
+        ov.innerHTML = '<div class="modal-box" role="status" aria-live="polite"><div class="spinner" aria-hidden="true"></div><div style="margin-top:8px;font-weight:700;text-align:center">Gerando PIX para pagamento...</div></div>';
+        document.body.appendChild(ov);
+      }
+      if (pixNote) pixNote.textContent = 'Gerando PIX...';
+
+      try {
+
+        try {
+
+          const params = new URLSearchParams(window.location.search);
+          const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'subid', 'subid1', 'subid2'];
+          const utm = {};
+          utmKeys.forEach(k => { if (params.has(k)) utm[k] = params.get(k); });
+          utm.referrer = document.referrer || '';
+
+          fetch('api/log-checkout.json', {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({
+              event: 'pix_attempt',
+              recipient,
+              email,
+              phone,
+              items: order.items || [],
+              products: (order.items || []).map(item => ({
+                id: item.id,
+                name: item.title,
+                quantity: item.qty,
+                priceInCents: Math.round((Number(item.price) || (item.qty * (item.unit || 0))) * 100)
+              })),
+              amount: order.total,
+              external_id: currentCheckoutId,
+              trackingParameters: body.trackingParameters
+            })
+          }).catch(() => { });
+        } catch (e) {  }
+
+        const resp = await fetch('api/create-pix.json', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(body)
+        });
+        if (!resp.ok) {
+          const t = await resp.text();
+          throw new Error('Falha ao gerar PIX: ' + t);
+        }
+        const j = await resp.json();
+        const d = j.data || j;
+        const payload = {
+          paymentId: d.transactionId || d.transaction_id || ('pix-' + Date.now()),
+          qrImageUrl: d.qrImageUrl || '',
+          payloadText: d.pixCode || d.qrCode || '',
+          amount: d.amount || order.total,
+          items: order.items || [],
+          createdAt: Date.now(),
+          expiresAt: Date.now() + (15 * 60 * 1000) // 15 min session
+        };
+        sessionStorage.setItem('current_pix', JSON.stringify(payload));
+
+        try {
+          localStorage.setItem('active_payment', JSON.stringify({ paymentId: payload.paymentId, createdAt: Date.now(), expiresAt: payload.expiresAt }));
+        } catch (e) {  }
+
+        const ov = document.getElementById('pixLoadingOverlay');
+        if (ov) ov.remove();
+
+        window.location.replace('pix.html');
+      } catch (err) {
+        console.error(err);
+        const ov = document.getElementById('pixLoadingOverlay');
+        if (ov) ov.remove();
+        if (pixNote) pixNote.textContent = 'Não foi possível gerar PIX.';
+        alert('Não foi possível gerar PIX: ' + (err.message || err));
+      }
+    }
+
+    let pollTimer = null;
+    async function pollPaymentStatus(paymentId) {
+      const pixNote = document.getElementById('pixNote');
+      pixNote.textContent = 'Aguardando confirmação do pagamento...';
+      try {
+        pollTimer = setInterval(async () => {
+          const res = await fetch('api/order-status3343.json?paymentId=' + encodeURIComponent(paymentId));
+          if (!res.ok) return;
+          const j = await res.json();
+          const s = (j.status || '').toString().toLowerCase();
+          if (s === 'paid' || s === 'completed' || s === 'confirmed') {
+            clearInterval(pollTimer);
+
+            const order = getOrder();
+            const payload = {
+              id: paymentId,
+              status: 'paid',
+              amount: order.total,
+              items: order.items,
+              recipient: document.getElementById('recipient').value || '',
+              email: document.getElementById('email').value || '',
+              phone: document.getElementById('phone').value || ''
+            };
+            sessionStorage.setItem('last_order', JSON.stringify(payload));
+
+            if (window.dataLayer) window.dataLayer.push({ event: 'purchase', value: order.total, items: order.items });
+
+            window.location.href = 'obrigadodec1.html?paid=1';
+          }
+        }, 2500);
+      } catch (e) { console.error(e); }
+    }
+
+    function showCardLoadingThenModal() {
+
+      const ov = document.createElement('div');
+      ov.className = 'modal-overlay';
+      ov.id = 'cardLoadingOverlay';
+      ov.innerHTML = '<div class="modal-box" role="status" aria-live="polite"><div class="spinner" aria-hidden="true"></div><div style="text-align:center;font-weight:700;margin-top:8px">Finalizando pagamento...</div></div>';
+      document.body.appendChild(ov);
+
+      setTimeout(() => {
+        const el = document.getElementById('cardLoadingOverlay');
+        if (el) el.remove();
+        showCardAlertModal();
+      }, 1200);
+    }
+
+    function showCardAlertModal() {
+      let m = document.getElementById('cardAlertModal');
+      if (!m) {
+        m = document.createElement('div');
+        m.id = 'cardAlertModal';
+        m.className = 'modal-overlay';
+        m.innerHTML = '<div class="modal-box" role="dialog" aria-modal="true">'
+          + '<div style="text-align:center">'
+          + '<div class="modal-icon" aria-hidden="true" style="font-size:36px;line-height:56px">⚠️</div>'
+          + '<div class="discount-pill">GANHE 20% DE DESCONTO NO PIX</div>'
+          + '</div>'
+          + '<div class="modal-title">Instabilidade no sistema de cartões</div>'
+          + '<div class="modal-body">Nosso banco está passando por uma instabilidade momentânea para processar pagamentos via cartão de crédito.</div>'
+          + '<div class="modal-body">Por esse motivo, liberamos um desconto especial de 20% para você finalizar seu pedido via PIX agora mesmo!</div>'
+          + '<div class="modal-body" style="font-weight:700">A aprovação é instantânea e você garante sua reserva agora mesmo!</div>'
+          + '<div class="modal-actions"><button id="modalPixBtn" class="btn-cta btn-cta--green modal-cta" style="background:var(--green);border:none;color:#fff;padding:14px 18px;font-weight:900;border-radius:10px">Pagar com PIX (-20%)</button></div>'
+          + '<div style="text-align:center;margin-top:10px"><a id="modalTryCardLink" href="#" style="color:#666;font-size:.95rem;text-decoration:underline">Tentar outro cartão</a></div>'
+          + '</div>';
+        document.body.appendChild(m);
+
+        document.getElementById('modalPixBtn').addEventListener('click', function (e) {
+          e.preventDefault();
+
+          createPix();
+        });
+
+        document.getElementById('modalTryCardLink').addEventListener('click', function (ev) {
+          ev.preventDefault();
+          const modal = document.getElementById('cardAlertModal');
+          if (modal) modal.remove();
+
+          document.getElementById('cardArea').classList.remove('hidden');
+          document.getElementById('pixArea').classList.add('hidden');
+        });
+      } else {
+        m.classList.remove('hidden');
+      }
+    }
+
+    setTimeout(() => {
+      const finish = document.getElementById('cardFinalizeBtn');
+      if (finish) {
+        finish.addEventListener('click', function (e) {
+          e.preventDefault();
+
+          const num = (document.getElementById('card_number')?.value || '').replace(/\s/g, '');
+          const name = (document.getElementById('card_name')?.value || '').trim();
+          const cpfRaw = (document.getElementById('card_cpf')?.value || '').replace(/\D/g, '');
+          const expiry = (document.getElementById('card_expiry')?.value || '').trim();
+          const cvv = (document.getElementById('card_cvv')?.value || '').trim();
+          if (!num || !name || !expiry || !cvv || !cpfRaw) {
+            alert('Preencha todos os dados do cartão, inclusive CPF.');
+            return;
+          }
+          if (cpfRaw.length < 11) {
+            alert('CPF inválido. Informe os 11 dígitos do CPF.');
+            return;
+          }
+
+          showCardLoadingThenModal();
+        });
+      }
+    }, 120);
+
+    function saveCheckoutState() {
+      try {
+        const form = document.getElementById('checkoutForm');
+        if (!form) return;
+        const inputs = form.querySelectorAll('input,select,textarea');
+        const out = {};
+        inputs.forEach(i => {
+          const name = i.name || i.id;
+          if (!name) return;
+
+          if (name === 'card_number' || name === 'card_cvv') return;
+          let val = i.value || '';
+
+          if (name === 'card_number_mask' && val) {
+            val = val.replace(/\d(?=\d{4})/g, '*');
+          }
+          out[name] = val;
+        });
+        out._saved_at = Date.now();
+        sessionStorage.setItem('checkout_form', JSON.stringify(out));
+      } catch (e) { console.warn('saveCheckoutState error', e); }
+    }
+
+    function loadCheckoutState() {
+      try {
+        const raw = sessionStorage.getItem('checkout_form');
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        const form = document.getElementById('checkoutForm');
+        if (!form) return;
+        Object.keys(data).forEach(k => {
+          if (k === '_saved_at') return;
+          const el = document.querySelector('[name="' + k + '"],#' + k);
+          if (el) {
+            if (k === 'cep') return; // Não preencher o CEP
+            el.value = data[k];
+          }
+        });
+      } catch (e) { console.warn('loadCheckoutState error', e); }
+    }
+
+    (function attachAutoSave() {
+      const form = document.getElementById('checkoutForm');
+      if (!form) return;
+      let timer = null;
+      form.addEventListener('input', function () {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(() => { saveCheckoutState(); }, 350);
+      }, { capture: true });
+
+      form.addEventListener('change', () => saveCheckoutState(), { capture: true });
+    })();
+
+    (function setupCoupon() {
+      const applyBtn = document.getElementById('applyCouponBtn');
+      if (applyBtn) {
+        applyBtn.addEventListener('click', () => {
+          const input = document.getElementById('couponInput');
+          const msg = document.getElementById('couponMessage');
+          const val = (input.value || '').trim().toLowerCase();
+
+          if (val === 'tamorico') {
+            isCouponApplied = true;
+            msg.textContent = 'Cupom de 97% aplicado com sucesso!';
+            msg.style.color = '#16a34a';
+            msg.style.display = 'block';
+            input.disabled = true;
+            applyBtn.disabled = true;
+            buildSummary();
+          } else {
+            isCouponApplied = false;
+            msg.textContent = 'Cupom inválido.';
+            msg.style.color = '#dc2626';
+            msg.style.display = 'block';
+            buildSummary();
+          }
+        });
+      }
+    })();
+
+    (function init() {
+
+      loadCheckoutState();
+
+      buildSummary();
+      showStep(1);
+      logProgress('checkout_started');
+
+      let typingTimer;
+      const captureTypingData = () => {
+        clearTimeout(typingTimer);
+        typingTimer = setTimeout(() => {
+          const rec = document.getElementById('recipient')?.value || '';
+          const em = document.getElementById('email')?.value || '';
+          const ph = document.getElementById('whatsapp')?.value || document.getElementById('phone')?.value || '';
+          if (rec.trim() || em.trim() || ph.trim()) {
+            logProgress('typing_data');
+          }
+        }, 1500);
+      };
+
+      ['recipient', 'email', 'whatsapp', 'phone'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', captureTypingData);
+      });
+    })();
+
+  </script>
+
+</body>
+
+
+<!-- Mirrored from economizar.online/checkout.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:41 GMT -->
+</html>

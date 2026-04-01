@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<!-- Mirrored from economizar.online/obrigado.html?paid=1 by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:43 GMT -->
+<head>
+  <script>
+  (function() {
+      const forbidden = ['client_ip_address', 'ip_address', 'client_user_agent'];
+      const originalFbq = window.fbq;
+      window.fbq = function() {
+          if (arguments[0] === 'track' || arguments[0] === 'trackCustom') {
+              const params = arguments[2];
+              if (params && typeof params === 'object') {
+                  for (const key of forbidden) {
+                      if (key in params) {
+                          delete params[key];
+                      }
+                  }
+              }
+          }
+          if (originalFbq) originalFbq.apply(this, arguments);
+          else (window.fbq.q = window.fbq.q || []).push(arguments);
+      };
+      try {
+          const url = new URL(window.location.html);
+          let changed = false;
+          for (const key of forbidden) {
+              if (url.searchParams.has(key)) {
+                  url.searchParams.delete(key);
+                  changed = true;
+              }
+              localStorage.removeItem(key);
+              sessionStorage.removeItem(key);
+          }
+          if (changed) window.history.replaceState({}, '', url.toString());
+      } catch(e) {}
+  })();
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Obrigado - PoupeGás</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f7f8fb;
+      color: #333;
+      margin: 0;
+      padding: 50px 20px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: 'Poppins', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 720px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .06);
+      margin-bottom: auto
+    }
+
+    @media(min-width: 768px) {
+      .wrap {
+        padding: 28px;
+      }
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      color: #0b7a4a
+    }
+
+    .muted {
+      color: #666
+    }
+
+    .topbar {
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      border-bottom: 1px solid hsl(0 0% 90%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      padding: 0.5rem;
+      z-index: 10002;
+      width: 100%;
+    }
+
+    .topbar .title {
+      font-family: 'Poppins', sans-serif;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.01em;
+    }
+
+    .topbar {
+      background-color: #003366;
+      border-bottom: 2px solid #fcb11b;
+    }
+
+    footer {
+      border-top: 1px solid hsl(0 0% 90%);
+      background-color: hsl(0 0% 100%);
+      padding: 2rem 1rem 3rem;
+      text-align: center;
+      width: 100%;
+      box-sizing: border-box;
+      margin-top: 40px;
+      position: relative;
+    }
+
+    .footer-content {
+      max-width: 48rem;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    @media(min-width: 768px) {
+      .footer-row {
+        flex-direction: row;
+      }
+    }
+
+    .footer-row img {
+      height: 2.5rem;
+      opacity: 0.8;
+    }
+
+    @media(min-width: 768px) {
+      .footer-row img {
+        height: 2.75rem;
+      }
+    }
+
+    .footer-text {
+      font-size: 0.875rem;
+      color: rgba(38, 38, 38, 0.7);
+    }
+
+    .footer-text-small {
+      font-size: 0.6875rem;
+      color: rgba(38, 38, 38, 0.6);
+      margin-top: 0.25rem;
+      line-height: 1.3;
+    }
+  </style>
+  
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "vsd5iu6dqx");
+</script>
+
+</head>
+
+<body>
+  <header class="topbar" role="banner" aria-hidden="false">
+    <img src="images/Ativo-1%404x.webp" alt="PoupeGás" width="90" height="30" style="height: 30px; width: auto; aspect-ratio: 120/40; object-fit: contain;">
+  </header>
+  <div class="wrap">
+    <h1>Pagamento confirmado</h1>
+    <p class="muted" id="msg">Obrigado pela sua compra! Seu pedido foi recebido com sucesso.</p>
+    <div id="orderInfo" style="margin-top:12px"></div>
+    <p style="margin-top:14px" class="muted"><strong>Atenção:</strong> Você receberá atualizações por
+      e‑mail e/ou WhatsApp sobre o andamento do pedido.<br>Em breve faremos o envio do seu código de rastreamento.</p>
+
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-row">
+        <span class="footer-text">Site seguro:</span>
+        <img src="assets/selos-rodape.webp" alt="Compra Segura" class="mb-4" style="height: 40px; opacity: 0.8;"
+          loading="lazy" />
+        <span class="footer-text" style="display:none; margin: 0 4px;" id="pipe-sep">|</span>
+        <span class="footer-text">CNPJ 26.682.422/0001-88</span>
+      </div>
+      <div class="footer-text" style="margin-top:8px;">
+        © 2026 PoupeGás – Todos os direitos reservados.
+      </div>
+      <p class="footer-text-small">
+        Rua Oswaldo Arouca, 456, Vila Formosa, São Paulo-SP, 03363-000.
+      </p>
+    </div>
+  </footer>
+  <style>
+    @media(min-width: 768px) {
+      #pipe-sep {
+        display: inline-block !important;
+        color: rgba(38, 38, 38, 0.4);
+      }
+    }
+  </style>
+
+  <script>
+
+    const data = JSON.parse(sessionStorage.getItem('last_order') || 'null');
+    if (data) {
+      let html = '<div><strong>ID:</strong> ' + (data.id || '—') + '</div>';
+      if (data.items && data.items.length) {
+        html += '<div style="margin-top:8px"><strong>Itens:</strong></div>';
+        html += data.items.map(it => '<div style="display:flex;align-items:center;margin-top:6px"><img src="' + (it.thumb || '') + '" style="width:56px;height:56px;object-fit:cover;border-radius:6px;margin-right:8px" alt=""><div><div style="font-weight:800">' + it.title + '</div><div class="muted">' + (it.qty || 0) + ' x R$ ' + (Number(it.unit || it.price || 0).toFixed(2)).replace('.', ',') + '</div></div></div>').join('');
+      } else {
+        html += '<div><strong>Quantidade:</strong> ' + (data.qty || '—') + ' pacotes</div>';
+      }
+      html += '<div style="margin-top:8px"><strong>Valor:</strong> R$ ' + (Number(data.amount || 0).toFixed(2).replace('.', ',')) + '</div>';
+      document.getElementById('orderInfo').innerHTML = html;
+
+      const value = data.amount || 0;
+      const contents = (data.items || []).map(it => ({
+        id: it.id || it.title,
+        name: it.title,
+        quantity: it.qty || 1,
+        item_price: it.price || it.unit || 0
+      }));
+
+      const utmPayload = {
+        order_id: data.id || '',
+        value: value,
+        currency: 'BRL',
+        contents: contents
+      };
+
+    } else {
+      document.getElementById('orderInfo').textContent = 'Detalhes do pedido não encontrados.';
+    }
+
+  </script>
+
+</body>
+
+
+<!-- Mirrored from economizar.online/obrigado.html?paid=1 by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 01 Apr 2026 14:50:43 GMT -->
+</html>
